@@ -1,0 +1,3723 @@
+[
+  {
+    "slug": "oleksandr-oleksandrovych-aziukovskyi",
+    "name": "Олександр Олександрович Азюковський",
+    "role": "ректор",
+    "workplace": "Національний технічний університет \"Дніпровська політехніка\"",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "aziukovskiy_O@nmu.org.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 95 778 35 75",
+        "tel": "+380957783575"
+      }
+    ],
+    "birth": "24.08.1976",
+    "joined": "2024",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "tetiana-iuriivna-akimova",
+    "name": "Тетяна Юріївна Акімова",
+    "role": "к.н.з державного управління, доцент",
+    "workplace": "кафедра соціальної роботи, управління і педагіки ЧНУ ім. П. Могили",
+    "city": "Миколаїв",
+    "cityId": "mykolaiv",
+    "email": "tanjaskiba@gmail.com",
+    "emailAlt": "tanjaskiba@chmnu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 97 677 83 70",
+        "tel": "+380976778370"
+      }
+    ],
+    "birth": "02.11.1985",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/tetiana-iuriivna-akimova.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "natalia-mykhajlivna-andrijchuk",
+    "name": "Наталя Михайлівна Андрійчук",
+    "role": "кандидат педагогічних наук, доцент, завідувач кафедри іноземних мов",
+    "workplace": "Державний університет \"Житомирська політехніка\"",
+    "city": "Житомир",
+    "cityId": "zhytomyr",
+    "email": "andrnata1977@gmail.com",
+    "emailAlt": "andrnata1977@gmail.com",
+    "phone": [
+      {
+        "display": "+380 97 950 98 77",
+        "tel": "+380979509877"
+      }
+    ],
+    "birth": "19.11.1977",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/natalia-mykhajlivna-andrijchuk.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "nataliia-oleksandrivna-andrusiak",
+    "name": "Наталія Олександрівна Андрусяк",
+    "role": "д.е.н., професор кафедри економіки підприємства, обліку і аудиту; учений секретар університету",
+    "workplace": "Черкаський національний університет імені Богдана Хмельницького",
+    "city": "Черкаси",
+    "cityId": "cherkasy",
+    "email": "andrusiak.n@gmail.com",
+    "emailAlt": "andrusiak.n@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 123 40 08",
+        "tel": "+380671234008"
+      }
+    ],
+    "birth": "20.06.1981",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/nataliia-oleksandrivna-andrusiak.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "artem-ievhenovych-artiukhov",
+    "name": "Артем Євгенович Артюхов",
+    "role": "к.т.н., доцент, старший дослідник",
+    "workplace": "Сумський державний університет, кафедра маркетингу",
+    "city": "Суми",
+    "cityId": "sumy",
+    "email": "a.artyukhov@pohnp.sumdu.edu.ua",
+    "emailAlt": "a.artyukhov@pohnp.sumdu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 50 968 13 50",
+        "tel": "+380509681350"
+      }
+    ],
+    "birth": "28.09.1983",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/artem-ievhenovych-artiukhov.jpg",
+    "presidium": true,
+    "board": false
+  },
+  {
+    "slug": "artem-volodymyrovych-bardas",
+    "name": "Артем Володимирович Бардась",
+    "role": "професор, директор навчально-наукового інституту економіки.",
+    "workplace": "Національний технічний університет \"Дніпровська політехніка\"",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "bardas.a.v@nmu.one",
+    "emailAlt": "bardas.a.v@nmu.one",
+    "phone": [
+      {
+        "display": "+380 50 453 52 36",
+        "tel": "+380504535236"
+      }
+    ],
+    "birth": "22.03.1977",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/artem-volodymyrovych-bardas.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "svitlana-viktorivna-berezhna",
+    "name": "Світлана Вікторівна Бережна",
+    "role": "доктор філософських наук, професор, проректор з наукової, інноваційної і міжнародної діяльності.",
+    "workplace": "Харківський національний педагогічний університет імені Г. С. Сковороди",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "beregnasv@gmail.com",
+    "emailAlt": "beregnasv@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 426 27 60",
+        "tel": "+380674262760"
+      }
+    ],
+    "birth": "01.08. 1974",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/svitlana-viktorivna-berezhna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olena-oleksandrivna-bila",
+    "name": "Олена Олександрівна Біла",
+    "role": "Доктор педагогічних наук, професор кафедри дошкільної та початкової освіти",
+    "workplace": "Ізмаїльський державний гуманітарний університет",
+    "city": "Ізмаїл",
+    "cityId": null,
+    "email": "lenabila@gmail.com",
+    "emailAlt": "ole_ole@i.ua",
+    "phone": [
+      {
+        "display": "+380 63 617 64 74",
+        "tel": "+380636176474"
+      }
+    ],
+    "birth": "10.04.1971",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/olena-oleksandrivna-bila.png",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "kseniia-valeriivna-bliumska-danko",
+    "name": "Ксенія Валеріївна Блюмська-Данько",
+    "role": "кандидат економічних наук, доцент",
+    "workplace": "Сумський національний аграрний університет, директор офісу промоції",
+    "city": "Суми",
+    "cityId": "sumy",
+    "email": "kseniiabliumska@gmail.com",
+    "emailAlt": "kseniiabliumska@snau.edu.ua",
+    "phone": [
+      {
+        "display": "+380 95 676 92 08",
+        "tel": "+380956769208"
+      }
+    ],
+    "birth": "16.01.1988",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "anzhela-ivanivna-boiko",
+    "name": "Анжела Іванівна Бойко",
+    "role": "Завідувач кафедри філософських і політичних наук, доктор філософських наук, професор",
+    "workplace": "Черкаський державний технологічний університет",
+    "city": "Черкаси",
+    "cityId": "cherkasy",
+    "email": "a.boiko@chdtu.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 98 476 63 74",
+        "tel": "+380984766374"
+      }
+    ],
+    "birth": "07.01.1970",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "anzhela-petrivna-boiko",
+    "name": "Анжела Петрівна Бойко",
+    "role": "кандидит технічних наук, доцент, декан факультета комп'ютерних наук",
+    "workplace": "Чорноморський національний університет імені Петра Могили",
+    "city": "Миколаїв",
+    "cityId": "mykolaiv",
+    "email": "anzhela.boiko@chmnu.edu.ua",
+    "emailAlt": "angboyko1996@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 739 83 71",
+        "tel": "+380677398371"
+      }
+    ],
+    "birth": "02.04.1970",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "mariia-mykolaivna-bojko",
+    "name": "Марія Миколаївна Бойко",
+    "role": "доктор педагогічних наук, професор кафедри педагогіки і методики початкової та дошкільної освіти",
+    "workplace": "Тернопільський національний педагогічний університет імені Володимира Гнатюка",
+    "city": "Тернопіль",
+    "cityId": "ternopil",
+    "email": "mariyaboykodek@gmail.com",
+    "emailAlt": "mariyaboykodek@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 352 20 32",
+        "tel": "+380673522032"
+      }
+    ],
+    "birth": "27.08.1972",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/mariia-mykolaivna-bojko.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "myroslava-veliksivna-bosovska",
+    "name": "Мирослава Веліксівна Босовська",
+    "role": "доктор економічних наук, професор, професор кафедри готельно-ресторанного бізнесу; Голова ГЕР 24 Національного агенства із забезпечення якості вищої освіти",
+    "workplace": "Державний торговельно-економічний університет",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "bosovskam@ukr.net",
+    "emailAlt": "m.bosovskaya@knute.edu.ua; mbosovska@naga.gov.ua",
+    "phone": [
+      {
+        "display": "+380 67 605 25 79",
+        "tel": "+380676052579"
+      }
+    ],
+    "birth": "05.08.1977",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "/people/myroslava-veliksivna-bosovska.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "tetiana-viktorivna-botsian",
+    "name": "Тетяна Вікторівна Боцян",
+    "role": "кандидат економічних наук, доцент",
+    "workplace": "Житомирський державний університет імені Івана Франка",
+    "city": "Житомир",
+    "cityId": "zhytomyr",
+    "email": "botsian.tetiana@zu.edu.ua",
+    "emailAlt": "botsian.tetiana@gmail.com",
+    "phone": [
+      {
+        "display": "+380 96 931 89 29",
+        "tel": "+380969318929"
+      }
+    ],
+    "birth": "03.03.1981",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "tetiana-borysivna-kablova",
+    "name": "Тетяна Борисівна Булах (Каблова)",
+    "role": "учений секретар, професор кафедри музично-теоретичних дисциплін",
+    "workplace": "Київська муніципальна академія естрадного та циркового мистецтв",
+    "city": "Ірпінь",
+    "cityId": null,
+    "email": "tetianakablova@gmail.com",
+    "emailAlt": "t.kablova@kmaecm.edu.ua",
+    "phone": [
+      {
+        "display": "+380 99 602 79 27",
+        "tel": "+380996027927"
+      }
+    ],
+    "birth": "22.04.1984",
+    "joined": "2023",
+    "basis": "Заява",
+    "photo": "/people/tetiana-borysivna-kablova.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "bulbeniuk-svitlana-stepanivna",
+    "name": "Світлана Степанівна Бульбенюк",
+    "role": "кандидат політичних наук, доцент",
+    "workplace": "Київський націонашльний економічний університет імені Вадима Гетьмана",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "svisb@ukr.net",
+    "emailAlt": "bulbeniuk.svitlana@kneu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 67 185 83 71",
+        "tel": "+380671858371"
+      }
+    ],
+    "birth": "14.07.1977",
+    "joined": "2023",
+    "basis": "Заява",
+    "photo": "/people/bulbeniuk-svitlana-stepanivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "vira-volodymyrivna-burnazova",
+    "name": "Віра Володимирівна Бурназова",
+    "role": "Завідувачка кафедри сценічного мистецтва і культури, кандидатка педагогічних наук, доцентка",
+    "workplace": "Київський національний університет технологій та дизайну",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "vvburnazova@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 67 308 28 03",
+        "tel": "+380673082803"
+      }
+    ],
+    "birth": "31.05.1968",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "bohdan-bohdanovych-buiak",
+    "name": "Богдан Богданович Буяк",
+    "role": "доктор філософських наук, кандидат історичних наук, професор кафедри філософії та суспільних наук, член-кореспондент НАПН України",
+    "workplace": "Ректор Тернопільського національного педагогічного університету імені Володимира Гнатюка",
+    "city": "Тернопіль",
+    "cityId": "ternopil",
+    "email": "bbb261074@gmail.com",
+    "emailAlt": "bbb261074@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 350 65 64",
+        "tel": "+380673506564"
+      }
+    ],
+    "birth": "26.10.1974",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olha-volodymyrivna-viunyk",
+    "name": "Ольга Володимирівна В'юник",
+    "role": "Професор кафедри економіки, менеджменту та комерційної діяльності, кандидат економічних наук, доцент",
+    "workplace": "Центральноукраїнський національний технічний університет",
+    "city": "Кропивницький",
+    "cityId": null,
+    "email": "olhaviunyk@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 95 012 98 19",
+        "tel": "+380950129819"
+      }
+    ],
+    "birth": "15.12.1982",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olesia-petrivna-vashchuk",
+    "name": "Олеся Петрівна Ващук",
+    "role": "доктор юридичних наук, доцент",
+    "workplace": "професор кафедри криміналістики Національного університету \"Одеська юридична академія\"",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "earth.olesia@gmail.com",
+    "emailAlt": "earth.olesia@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 559 76 46",
+        "tel": "+380675597646"
+      }
+    ],
+    "birth": "03.05.1986",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/olesia-petrivna-vashchuk.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "olena-mykhajlivna-voiedilova",
+    "name": "Олена Михайлівна Воєділова",
+    "role": "канд. пед. наук, доцентка",
+    "workplace": "Національний університет \"Чернігівський колегіум\"імені Т.Г. Шевченка",
+    "city": "Чернігів",
+    "cityId": null,
+    "email": "voiedilovaid@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 93 723 35 86",
+        "tel": "+380937233586"
+      }
+    ],
+    "birth": "01.02.1981",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "/people/olena-mykhajlivna-voiedilova.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oleksandr-anatolijovych-halych",
+    "name": "Олександр Анатолієвич Галич",
+    "role": "Ректор",
+    "workplace": "Полтавський державний аграрний університет",
+    "city": "Полтава",
+    "cityId": "poltava",
+    "email": "galych@pdau.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 95 417 58 17",
+        "tel": "+380954175817"
+      }
+    ],
+    "birth": "15.05.1977",
+    "joined": "2024",
+    "basis": "Заява",
+    "photo": "/people/oleksandr-anatolijovych-halych.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "ihor-vasylovych-hevko",
+    "name": "Ігор Васильович Гевко",
+    "role": "доктор педагогічних наук, професор кафедри комп'ютерних технологій",
+    "workplace": "Проректор з навчально-методичної роботи Тернопільського національного педагогічного університету імені Володимира Гнатюка",
+    "city": "Тернопіль",
+    "cityId": "ternopil",
+    "email": "gevko.i@gmail.com",
+    "emailAlt": "gevko.i@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 759 59 66",
+        "tel": "+380677595966"
+      }
+    ],
+    "birth": "17.07.1974",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/ihor-vasylovych-hevko.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-viacheslavivna-hontareva",
+    "name": "Ірина Вячеславівна Гонтарева",
+    "role": "доктор економічних наук, професор",
+    "workplace": "Професор кафедри маркетингу, менеджменту та підприємництва ХНУ імені В.Н. Каразіна",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "ivgontareva@gmail.com",
+    "emailAlt": "igontareva@karazin.ua",
+    "phone": [
+      {
+        "display": "+380 66 689 78 90",
+        "tel": "+380666897890"
+      }
+    ],
+    "birth": "28.09.1976",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/iryna-viacheslavivna-hontareva.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iuliia-anatoliivna-honcharova",
+    "name": "Юлія Анатоліївна Гончарова",
+    "role": "Кандидат юридичних наук, доцент, доцент кафедри міжнародного, цивільного та комерційного права, декан факультету міжнародної торгівлі та права",
+    "workplace": "Державний торговельно-економічний університет",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "y.goncharova@knute.edu.ua",
+    "emailAlt": "j.goncharova.fmtp@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 139 39 09",
+        "tel": "+380501393909"
+      }
+    ],
+    "birth": "09.08.1986",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olha-stepanivna-hrynkevych",
+    "name": "Ольга Степанівна Гринькевич",
+    "role": "Професор кафедри статистики, доктор економічних наук, доцент",
+    "workplace": "Львівський національний університет імені Івана Франка",
+    "city": "Львів",
+    "cityId": "lviv",
+    "email": "olha.hrynkevych@lnu.edu.ua",
+    "emailAlt": "olha.hrynkevych@lnu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 32 239 40 29",
+        "tel": "+380322394029"
+      }
+    ],
+    "birth": "13.08.1972",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/olha-stepanivna-hrynkevych.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "halyna-mykhailivna-hrytsuliak",
+    "name": "Галина Михайлівна Грицуляк",
+    "role": "Завкафедри ТЗБП, доктор с.-г. наук",
+    "workplace": "Івано-Франківський національний технічний університет нафти і газу",
+    "city": "Івано-Франківськ",
+    "cityId": "ivanofrankivsk",
+    "email": "gritsulyaka@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "066322327",
+        "tel": "066322327"
+      },
+      {
+        "display": "+380 95 898 87 21",
+        "tel": "+380958988721"
+      }
+    ],
+    "birth": "20.06.1984",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "hanna-serhiivna-hrinchenko",
+    "name": "Ганна Сергіївна Грінченко",
+    "role": "кандидат технічних наук, доцент",
+    "workplace": "Українська інженерно-педагогічна академія (м. Харків), Керівник з наукової діяльності, доцент кафедри Автоматизації, метрології та енергоефективних технологій",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "hrinchenko@uipa.edu.ua",
+    "emailAlt": "a.kiporenko@ukr.net",
+    "phone": [
+      {
+        "display": "+380 66 594 66 87",
+        "tel": "+380665946687"
+      }
+    ],
+    "birth": "02.07.1982",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olena-antonivna-hrishnova",
+    "name": "Олена Антонівна Грішнова",
+    "role": "доктор економічних наук, професор",
+    "workplace": "Професор кафедри економіки підприємства КНУ імені Тараса Шевченка",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "grishnova@ukr.net",
+    "emailAlt": "grishnova@knu.ua",
+    "phone": [
+      {
+        "display": "+380 67 603 00 00",
+        "tel": "+380676030000"
+      }
+    ],
+    "birth": "14.04.1960",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/olena-antonivna-hrishnova.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-huramivna-hubeladze",
+    "name": "Ірина Гурамівна Губеладзе",
+    "role": "кандидат психологічних наук.",
+    "workplace": "Національна академія педагогічних наук). голова Ради молодих вчених НАПН України, голова Ради молодих вчених Інституту соціальної та політичної психології НАПН України",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "iryna.hubeladze@ispp.org.ua",
+    "emailAlt": "iryna.hubeladze@ispp.org.ua",
+    "phone": [
+      {
+        "display": "+380 66 252 19 62",
+        "tel": "+380662521962"
+      }
+    ],
+    "birth": "18.12.1983",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/iryna-huramivna-hubeladze.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olha-ivanivna-hurenko",
+    "name": "Ольга Іванівна Гуренко",
+    "role": "Доктор педагогічних наук, професор, перший проректор",
+    "workplace": "Бердянський державний педагогічний університет",
+    "city": "Бердянськ",
+    "cityId": "berdiansk",
+    "email": "hurenkoolga75@gmail.com",
+    "emailAlt": "hurenkoolga75@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 533 09 01",
+        "tel": "+380505330901"
+      }
+    ],
+    "birth": "06.10.1975",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/olha-ivanivna-hurenko.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iurij-ivanovych-danko",
+    "name": "Юрій Іванович Данько",
+    "role": "доктор еокномічних наук, професор",
+    "workplace": "Сумський національний аграрний університет, проректор з наукової роботи",
+    "city": "Суми",
+    "cityId": "sumy",
+    "email": "yuriy.i.danko@gmail.com",
+    "emailAlt": "y.danko@snau.edu.ua",
+    "phone": [
+      {
+        "display": "+380 50 693 52 05",
+        "tel": "+380506935205"
+      }
+    ],
+    "birth": "25.03.1982",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/iurij-ivanovych-danko.jpg",
+    "presidium": true,
+    "board": false
+  },
+  {
+    "slug": "viktoriia-volodymyrivna-datsenko",
+    "name": "Вікторія Володимирівна Даценко",
+    "role": "деканка факультету економіку, бізнесу та міжнародних відносин, кандидат економічних наук, доцент",
+    "workplace": "Університет митної справи та фінансів",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "vd20042011@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 99 340 28 67",
+        "tel": "+380993402867"
+      }
+    ],
+    "birth": "23.01.1978",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oleh-teodoziiovych-deviniak",
+    "name": "Олег Теодозійович Девіняк",
+    "role": "Кандидат медичних наук, в.о. декана медичного факультету",
+    "workplace": "ДВНЗ \"Ужгородський національний університет\"",
+    "city": "Ужгород",
+    "cityId": "uzhhorod",
+    "email": "oleg.devinyak@uzhnu.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 372 87 86",
+        "tel": "+380503728786"
+      }
+    ],
+    "birth": "29.02.1988",
+    "joined": "2024",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-oleksandrivna-dehtiarova",
+    "name": "Ірина Олександрівна Дегтярьова",
+    "role": "PhD (політичні науки та адміністрування), кандидат філологічних наук",
+    "workplace": "Фундація польських ректорів - Варшавська Політехніка",
+    "city": "Варшава",
+    "cityId": null,
+    "email": "irina.degtiarova@gmail.com",
+    "emailAlt": "iryna.degtyarova.frp@pw.edu.pl",
+    "phone": [
+      {
+        "display": "+48 502 649 512",
+        "tel": "+48502649512"
+      }
+    ],
+    "birth": "17.06.1981",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/iryna-oleksandrivna-dehtiarova.jpg",
+    "presidium": true,
+    "board": false
+  },
+  {
+    "slug": "tetiana-mykolaivna-dyman",
+    "name": "Тетяна Миколаївна Димань",
+    "role": "доктор сільськогосподарських наук, професор",
+    "workplace": "Білоцерківський національний аграрний університет, проректор з освітньої, виховної та міжнародної діяльності",
+    "city": "Біла Церква",
+    "cityId": null,
+    "email": "tetyanadyman@gmail.com",
+    "emailAlt": "tetyana.dyman@btsau.edu.ua",
+    "phone": [
+      {
+        "display": "+380 67 975 73 46",
+        "tel": "+380679757346"
+      }
+    ],
+    "birth": "25.11.1965",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/tetiana-mykolaivna-dyman.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oleksandr-volodymyrovych-dluhopolskyj",
+    "name": "Олександр Володимирович Длугопольський",
+    "role": "доктор економічних наук, професор",
+    "workplace": "Західноукраїнський національний універсиет, Тернопільський національний педагогічний університет, НАЗЯВО",
+    "city": "Тернопіль",
+    "cityId": "ternopil",
+    "email": "dlugopolsky77@gmail.com",
+    "emailAlt": "dlugopolsky77@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 163 29 40",
+        "tel": "+380671632940"
+      }
+    ],
+    "birth": "23.04.1977",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/oleksandr-volodymyrovych-dluhopolskyj.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "hryhorii-stepanovych-dmytriv",
+    "name": "Григорій Степанович Дмитрів",
+    "role": "доктор хімічних наук, доцент, декан хімічного факультету, доцент кафедри неорганічної хімії",
+    "workplace": "Львівський національний університет імені Івана Франка",
+    "city": "Львів",
+    "cityId": "lviv",
+    "email": "grygoriy.dmytriv@lnu.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 67 439 89 56",
+        "tel": "+380674398956"
+      }
+    ],
+    "birth": "13.11.1970",
+    "joined": "2024",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-ivanivna-dobroskok",
+    "name": "Ірина Іванівна Доброскок",
+    "role": "завідувач кафедри професійної освіти доктор педагогічних наук, професор",
+    "workplace": "Переяслав-Хмельницький державний педагогічний університет імені Григорія Сковороди\"",
+    "city": "Переяслав",
+    "cityId": null,
+    "email": "irina.dobroskok@gmail.com",
+    "emailAlt": "Irina.dobroskok@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 443 02 87",
+        "tel": "+380504430287"
+      }
+    ],
+    "birth": "28.06.1968",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/iryna-ivanivna-dobroskok.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oleksandr-pavlovych-dorenskyi",
+    "name": "Олександр Павлович Доренський",
+    "role": "Доцент кафедри кібербезпеки та програмного забезпечення, кандидат технічних наук, доцент",
+    "workplace": "Центральноукраїнський національний технічний університет",
+    "city": "Кропивницький",
+    "cityId": null,
+    "email": "dorenskyiop@kntu.kr.ua",
+    "emailAlt": "dorensky@ukr.net",
+    "phone": [
+      {
+        "display": "+380 66 955 84 43",
+        "tel": "+380669558443"
+      }
+    ],
+    "birth": "25.05.1984",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "natalia-petrivna-dubrova",
+    "name": "Наталія Петрівна Дуброва",
+    "role": "К.е.н., доцент кафедри фінансів, банківської справи та страхування",
+    "workplace": "Дніпровський державний аграрно-економічний університет",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "ptsfkg@gmail.com",
+    "emailAlt": "ptsfkg@gmail.com",
+    "phone": [
+      {
+        "display": "+380 96 653 35 25",
+        "tel": "+380966533525"
+      }
+    ],
+    "birth": "28.05.1973",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/natalia-petrivna-dubrova.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "maryna-oleksandrivna-yelisieieva",
+    "name": "Марина Олександрівна Єлісєєва",
+    "role": "кандидат технічних наук",
+    "workplace": "Департамент освіти і науки Дніпропетровської облдержадміністрації",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "yelisieievamarina@gmail.com",
+    "emailAlt": "nauka318@ukr.net",
+    "phone": [
+      {
+        "display": "+380 99 420 07 31",
+        "tel": "+380994200731"
+      }
+    ],
+    "birth": "25.08.1987",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/maryna-oleksandrivna-yelisieieva.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iuliia-serhiivna-iepifanova",
+    "name": "Юлія Сергіївна Єпіфанова",
+    "role": "Кандидат юридичних наук",
+    "workplace": "Харківський національний університет імені В.Н. Каразіна",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "uliaepifanova19@gmail.com",
+    "emailAlt": "uliaepifanova19@gmail.com",
+    "phone": [
+      {
+        "display": "+380 97 791 93 47",
+        "tel": "+380977919347"
+      }
+    ],
+    "birth": "",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "alla-mykhailivna-zheliezniak",
+    "name": "Алла Михайлівна Желєзняк",
+    "role": "Доцент кафедри інформаційних технологій факультету механіки, енергетики та інформаційних технологій, кандидат економічних наук, доцент",
+    "workplace": "Львівський національний університет природокористування",
+    "city": "Львів",
+    "cityId": "lviv",
+    "email": "AZheleznjak@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 97 239 34 52",
+        "tel": "+380972393452"
+      }
+    ],
+    "birth": "10.12.1980",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oleksandr-volodymyrovych-zheliba",
+    "name": "Олександр Володимирович Желіба",
+    "role": "Керівник Центру ґендерної освіти, кандидат педагогічних наук, доцент",
+    "workplace": "Ніжинський державний університет імені Миколи Гоголя",
+    "city": "Ніжин",
+    "cityId": null,
+    "email": "geliba@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 98 490 35 48",
+        "tel": "+380984903548"
+      }
+    ],
+    "birth": "25.11.1975",
+    "joined": "2026",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oksana-anatoliivna-zhernovnykova",
+    "name": "Оксана Анатоліївна Жерновникова",
+    "role": "доктор педагогічних наук, професор, завідувач кафедри математики",
+    "workplace": "Харківський національний педагогічний університет імені Г.С.Сковороди",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "oazhernovnykova@gmail.com",
+    "emailAlt": "oazhernovnykova@gmail.com",
+    "phone": [
+      {
+        "display": "+380 97 018 61 37",
+        "tel": "+380970186137"
+      }
+    ],
+    "birth": "31.01.1982",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/oksana-anatoliivna-zhernovnykova.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "denys-mykhailovych-zahirniak",
+    "name": "Денис Михайлович Загірняк",
+    "role": "Ректор, доктор економічних наук, професор",
+    "workplace": "Кременчуцький національний університет імені Михайла Остроградського",
+    "city": "Кременчук",
+    "cityId": null,
+    "email": "deniszagirniak@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 656 52 40",
+        "tel": "+380506565240"
+      }
+    ],
+    "birth": "20.10.1973",
+    "joined": "2023",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "ruslana-pavlivna-zadorozhna",
+    "name": "Руслана Павлівна Задорожна",
+    "role": "кандидат економічних наук, доцент",
+    "workplace": "Білоцерківський національний агарний університет",
+    "city": "Біла Церква",
+    "cityId": null,
+    "email": "ruslana.zadorozhna@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 66 795 10 10",
+        "tel": "+380667951010"
+      }
+    ],
+    "birth": "25.10.1968",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olena-viktorivna-zaika",
+    "name": "Олена Вікторівна Заїка",
+    "role": "Доцент кафедри філософії, публічного управління та соціальної роботи, кандидат наук з державного управління",
+    "workplace": "Запорізький національний університет",
+    "city": "Запоріжжя",
+    "cityId": "zaporizhzhia",
+    "email": "helenzaika77@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 454 10 39",
+        "tel": "+380504541039"
+      }
+    ],
+    "birth": "11.03.1977",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "zaliubivska-oksana-bronislavivna",
+    "name": "Оксана Броніславівна Залюбівська",
+    "role": "канд.пед.наук, доцент кафедри філософії та гуманітарних наук",
+    "workplace": "Вінницький національний технічний університет",
+    "city": "Вінниця",
+    "cityId": "vinnytsia",
+    "email": "o.zaliubivska@gmail.com",
+    "emailAlt": "o.zaliubivska@vntu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 67 142 85 31",
+        "tel": "+380671428531"
+      }
+    ],
+    "birth": "04.03.1970",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/zaliubivska-oksana-bronislavivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "svitlana-zulfyrivna-zaripova",
+    "name": "Світлана Зульфирівна Заріпова",
+    "role": "директорка школи ПЗО \"КМДШ\", Почесний президент ГО \"Асоціація випускників Університету \"КРОК\"",
+    "workplace": "КМДШ - приватна школа",
+    "city": "",
+    "cityId": null,
+    "email": "zaripova.sz@gmail.com",
+    "emailAlt": "zaripova.sz@gmail.com",
+    "phone": [
+      {
+        "display": "+380 93 403 51 88",
+        "tel": "+380934035188"
+      }
+    ],
+    "birth": "04.06.1963",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olha-mykolaivna-kravets",
+    "name": "Ольга Миколаївна Іванова (Кравець)",
+    "role": "ст. викл., директорка відділу корпоративних комунікацій і PR",
+    "workplace": "кафедра Туризму і готельного господарства Харківського національного університету міського господарства імені О.М. Бекетова",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "Olga.Kravets@kname.edu.ua",
+    "emailAlt": "Olga.Kravets@kname.edu.ua",
+    "phone": [
+      {
+        "display": "+380 99 674 20 73",
+        "tel": "+380996742073"
+      }
+    ],
+    "birth": "03.03.1984",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/olha-mykolaivna-kravets.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "anatolij-oleksandrovych-ihnatovych",
+    "name": "Анатолій Олександрович Ігнатович",
+    "role": "кандидат технчних наук",
+    "workplace": "доцент кафедри електронних обчислювальних машин Національного університету \"Львівська політехніка\"",
+    "city": "Львів",
+    "cityId": "lviv",
+    "email": "Anatolii.O.Ihnatovych@lpnu.ua",
+    "emailAlt": "Anatolii.O.Ihnatovych@lpnu.ua",
+    "phone": [
+      {
+        "display": "+380 67 603 80 03",
+        "tel": "+380676038003"
+      }
+    ],
+    "birth": "07.04.1983",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/anatolij-oleksandrovych-ihnatovych.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "nataliia-mykhailivna-ishchenko",
+    "name": "Наталія Михайлівна Іщенко",
+    "role": "кандидат економічних наук, доцент, перший проректор",
+    "workplace": "Чорноморський національний університет імені Петра Могилиоморський національний університет імені Петра Могили",
+    "city": "Миколаїв",
+    "cityId": "mykolaiv",
+    "email": "nataly.ishchenko@chmnu.edu.ua",
+    "emailAlt": "mykolaiv_iu@gmail.com",
+    "phone": [
+      {
+        "display": "+380 63 183 25 94",
+        "tel": "+380631832594"
+      }
+    ],
+    "birth": "10.10.1984",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "ihor-oleksandrovych-kabanov",
+    "name": "Ігор Олександрович Кабанов",
+    "role": "директор департаменту з питань забезпечення діяльності",
+    "workplace": "Національне агентство із забезпечення якості вищої освіти",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "igor_kabanov@ukr.net",
+    "emailAlt": "igor_kabanov@ukr.net",
+    "phone": [
+      {
+        "display": "+380 50 357 44 05",
+        "tel": "+380503574405"
+      }
+    ],
+    "birth": "26.03.1976",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/ihor-oleksandrovych-kabanov.jpg",
+    "presidium": true,
+    "board": false
+  },
+  {
+    "slug": "iurii-olehovych-kahanov",
+    "name": "Юрій Олегович Каганов",
+    "role": "доктор історичних наук",
+    "workplace": "Запорізький національний університет проректор з науково-педагогічної роботи",
+    "city": "Запоріжжя",
+    "cityId": "zaporizhzhia",
+    "email": "znuhist@gmail.com",
+    "emailAlt": "znuhist@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 456 59 59",
+        "tel": "+380504565959"
+      }
+    ],
+    "birth": "10.06.1982",
+    "joined": "",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "lesia-mykhailivna-karpuk",
+    "name": "Леся Михайлівна Карпук",
+    "role": "Професор кафедри землеробства, агрохімії та ґрунтознавства, доктор с.-г. наук, професор",
+    "workplace": "Білоцерківський національний агарний університет",
+    "city": "Біла Церква",
+    "cityId": null,
+    "email": "lesya_karpuk@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 67 991 91 17",
+        "tel": "+380679919117"
+      }
+    ],
+    "birth": "10.04.1981",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "serhij-iakovych-kasian",
+    "name": "Сергій Якович Касян",
+    "role": "кандидат економічних наук, доцент",
+    "workplace": "Національний технічний університет \"Дніпровська політехніка\"",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "syakasian@ukr.net",
+    "emailAlt": "sergiuszkasian@gmail.com",
+    "phone": [
+      {
+        "display": "3800677000086",
+        "tel": "3800677000086"
+      }
+    ],
+    "birth": "25.02.1974",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/serhij-iakovych-kasian.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "andrii-bohdanovych-kernytskyi",
+    "name": "Андрій Богданович Керницький",
+    "role": "Доцент кафедри САПР, кандидат технічних наук, доцент",
+    "workplace": "Національний університет «Львівська політехніка»",
+    "city": "Львів",
+    "cityId": "lviv",
+    "email": "kernitsky@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 95 147 47 58",
+        "tel": "+380951474758"
+      }
+    ],
+    "birth": "12.08.1972",
+    "joined": "2026",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "nadiia-vitaliivna-kovalchuk",
+    "name": "Надія Віталіївна Ковальчук",
+    "role": "Перший проректор, кандидата економічних наук, доцент",
+    "workplace": "Луцький національний технічний університет",
+    "city": "Луцьк",
+    "cityId": "lutsk",
+    "email": "PnP@lntu.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 95 658 45 24",
+        "tel": "+380956584524"
+      }
+    ],
+    "birth": "08.06.1981",
+    "joined": "2024",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "kovalchuk-olena-serhiivna",
+    "name": "Олена Сергіївна Ковальчук",
+    "role": "головний науковий співробітник",
+    "workplace": "Національний університет харчових технологій",
+    "city": "Луцьк",
+    "cityId": "lutsk",
+    "email": "olenok@ukr.net",
+    "emailAlt": "malena.kovalchuk@gmail.com",
+    "phone": [
+      {
+        "display": "384380308",
+        "tel": "384380308"
+      }
+    ],
+    "birth": "04.08.1975",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/kovalchuk-olena-serhiivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oksana-anatoliivna-kovtun",
+    "name": "Оксана Ковтун",
+    "role": "кпн, доцент, проректор з міжнародної і проєктної діяльності,",
+    "workplace": "Університет Григорія Сковороди",
+    "city": "Переяслав",
+    "cityId": null,
+    "email": "kovtunok@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 73 061 69 35",
+        "tel": "+380730616935"
+      }
+    ],
+    "birth": "19.06.1982",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "/people/oksana-anatoliivna-kovtun.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "alla-viktorivna-kolisnyk",
+    "name": "Алла Вікторівна Колісник",
+    "role": "декан природоохоронного факультету ОДЕКУ, кандидат географічних наук, доцент",
+    "workplace": "Одеський державний екологічний університет",
+    "city": "Одеса",
+    "cityId": "odesa",
+    "email": "Kolisnyk.A.V@gmail.com",
+    "emailAlt": "Kolisnyk.A.V@gmail.com",
+    "phone": [
+      {
+        "display": "+380 66 575 01 04",
+        "tel": "+380665750104"
+      }
+    ],
+    "birth": "23.11.1983",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/alla-viktorivna-kolisnyk.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "kolisnyk-larysa-oleksiivna",
+    "name": "Лариса Олексіївна Колісник",
+    "role": "завідувач аспірантури і докторантури, доцент кафедри, кандидат соціологічних наук, керівник центру соціологічного аудиту НТУ \"ДП\"",
+    "workplace": "кафедра історії та політичної теорії Національного технічного університету \"Дніпровська політехніка\"",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "klarisaa@ukr.net",
+    "emailAlt": "krokpierwszy@gmail.com",
+    "phone": [
+      {
+        "display": "+380 66 119 43 83",
+        "tel": "+380661194383"
+      }
+    ],
+    "birth": "27.02.1976",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/kolisnyk-larysa-oleksiivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "nataliia-hryhorivna-komykh",
+    "name": "Наталія Григорівна Комих",
+    "role": "Завідувач кафедри психології соціології та педагогіки, кандидат соціологічних наук, доцент",
+    "workplace": "Дніпровський державний університет внутрішніх справ",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "komnata76.nk@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 66 494 31 76",
+        "tel": "+380664943176"
+      }
+    ],
+    "birth": "30.01.1976",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oksana-sozontivna-kondur",
+    "name": "Оксана Созонтівна Кондур",
+    "role": "Декан педагогічного факультету, доктор педагогічних наук професор",
+    "workplace": "Карпатський національний університет імені Василя Стефаника",
+    "city": "Івано-Франківськ",
+    "cityId": "ivanofrankivsk",
+    "email": "oksana.kondur@pnu.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 67 139 67 57",
+        "tel": "+380671396757"
+      }
+    ],
+    "birth": "05.07.1968",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "nataliia-iaroslavivna-kravchuk",
+    "name": "Наталія Ярославівна Кравчук",
+    "role": "доктор економічних наук, доцент, керівник Центру публічної дипломатії",
+    "workplace": "Центр публічної дипломатії, Дипломатична академія України імені Геннадія Удовенка при МЗС",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "nataliakravchuk7@gmail.com",
+    "emailAlt": "nataliakravchuk7@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 340 33 71",
+        "tel": "+380673403371"
+      }
+    ],
+    "birth": "19.05.1975",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oksana-anatoliivna-kraievska-2",
+    "name": "Оксана Анатоліївна Краєвська",
+    "role": "кандидат політичних наук, доцент, доцент кафедри країнознавства і міжнародного туризму факультету міжнародних відносин, провідний фахівець відділу міжнародних зв'язків / Координатор програми Еразмус+",
+    "workplace": "Львівського національного університету імені Івана Франка.",
+    "city": "Львів",
+    "cityId": "lviv",
+    "email": "oksana.krayevska@gmail.com",
+    "emailAlt": "oksana.krayevska@lnu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 67 274 78 35",
+        "tel": "+380672747835"
+      }
+    ],
+    "birth": "26.01.1979",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/oksana-anatoliivna-kraievska-2.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iurii-pavlovych-kryvenchuk",
+    "name": "Юрій Павлович Кривенчук",
+    "role": "Заступник директора з науково-педагогічної роботи Інституту комп’ютерних наук та інформаційних технологій, кандидат технічних наук, доцент",
+    "workplace": "Національний університет «Львівська політехніка»",
+    "city": "Львів",
+    "cityId": "lviv",
+    "email": "yurkokryvenchuk@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 68 227 13 43",
+        "tel": "+380682271343"
+      }
+    ],
+    "birth": "11.11.1987",
+    "joined": "2026",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-ivanivna-kryvosheia",
+    "name": "Ірина Іванівна Кривошея",
+    "role": "професор кафедри всесвітньої історії та методики навчання",
+    "workplace": "Уманський державний педагогічний університет імені Павла Тичини",
+    "city": "Умань",
+    "cityId": null,
+    "email": "iiivahnuk@gmail.com",
+    "emailAlt": "iiivahnuk@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 750 82 33",
+        "tel": "+380677508233"
+      }
+    ],
+    "birth": "12.08.1968",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/iryna-ivanivna-kryvosheia.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "kuzmak-olena-mykolaivna",
+    "name": "Олена Миколаївна Кузьмак",
+    "role": "доктор економічний наук, професор",
+    "workplace": "Луцький національний технічний університет",
+    "city": "Рівне",
+    "cityId": null,
+    "email": "kuzmakolena3007@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 97 159 33 68",
+        "tel": "+380971593368"
+      }
+    ],
+    "birth": "30.07.1979",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "/people/kuzmak-olena-mykolaivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "dmytro-viktorovych-kulibaba",
+    "name": "Дмитро Вікторович Кулібаба",
+    "role": "перший заступник директора",
+    "workplace": "Центр публічної комунікації та інформації КМДА",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "dkvs22@gmail.com",
+    "emailAlt": "dkvs22@gmail.com",
+    "phone": [
+      {
+        "display": "+380 63 472 99 99",
+        "tel": "+380634729999"
+      }
+    ],
+    "birth": "24.04.1981",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "valentyna-vitaliivna-lavrenenko",
+    "name": "Валентина Віталіївна Лаврененко",
+    "role": "к.е.н, професор",
+    "workplace": "ДВНЗ \"Київський національний економічний університет імені Вадима Гетьмана\"",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "vlave@ukr.net",
+    "emailAlt": "vlave@ukr.net",
+    "phone": [
+      {
+        "display": "+380 67 209 55 67",
+        "tel": "+380672095567"
+      }
+    ],
+    "birth": "02.09.1970",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "nelia-kostiantynivna-lebid",
+    "name": "Неля Костянтинівна Лебідь",
+    "role": "кандидат психологічних наук, доцент",
+    "workplace": "Київський університет імені Бориса Грінченка",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "nelja.lebid@gmail.com",
+    "emailAlt": "nelja.lebid@gmail.com",
+    "phone": [
+      {
+        "display": "+380 93 581 81 13",
+        "tel": "+380935818113"
+      }
+    ],
+    "birth": "16.11.1983",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/nelia-kostiantynivna-lebid.png",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "ihor-ihorovych-lyman",
+    "name": "Ігор Ігорович Лиман",
+    "role": "доктор історичних наук, професор",
+    "workplace": "Бердянський державний педагогічний університет",
+    "city": "Бердянськ",
+    "cityId": "berdiansk",
+    "email": "lyman@ukr.net",
+    "emailAlt": "lyman@ukr.net",
+    "phone": [
+      {
+        "display": "+380 97 506 72 30",
+        "tel": "+380975067230"
+      }
+    ],
+    "birth": "23.08.1971",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/ihor-ihorovych-lyman.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "maryna-valentynivna-lytvyn",
+    "name": "Марина Валентинівна Литвин",
+    "role": "кандидат економічних наук, доцент",
+    "workplace": "Національний технічний університет \"Дніпровська політехніка\", Директор Центру сталого розвитку",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "marina06324@gmail.com",
+    "emailAlt": "maryna_lytvyn@ukr.net",
+    "phone": [
+      {
+        "display": "+380 97 095 91 99",
+        "tel": "+380970959199"
+      }
+    ],
+    "birth": "29.03.1982",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/maryna-valentynivna-lytvyn.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "lozhnikov-oleksij-volodymyrovych",
+    "name": "Олексій Володимирович Ложніков",
+    "role": "",
+    "workplace": "",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 68 177 00 95",
+        "tel": "+380681770095"
+      }
+    ],
+    "birth": "",
+    "joined": "2023",
+    "basis": "Заява",
+    "photo": "/people/lozhnikov-oleksij-volodymyrovych.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iurii-anatoliiovych-lukianchuk",
+    "name": "Юрій Анатолійович Лук'янчук",
+    "role": "Доцент кафедри комп'ютерних наук, кандидат технічних наук, доцент",
+    "workplace": "Луцький національний технічний університет",
+    "city": "Луцьк",
+    "cityId": "lutsk",
+    "email": "iuriilukianchuk87@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 652 11 93",
+        "tel": "+380506521193"
+      }
+    ],
+    "birth": "04.06.1987",
+    "joined": "2026",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "zoriana-orestivna-lutsyshyn",
+    "name": "Зоряна Орестівна Луцишин",
+    "role": "доктор економічних наук, професор, помічник проректора з науково-педагогічної роботи, Заслужений працівник освіти України, Академік АН ВШ України",
+    "workplace": "Національний університет Києво-Могилянська академія",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "zoriana.lutsyshyn@knu.ua",
+    "emailAlt": "zoriana.lutsyshyn@knu.ua",
+    "phone": [
+      {
+        "display": "+380 67 328 73 64",
+        "tel": "+380673287364"
+      }
+    ],
+    "birth": "07.04.1968",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "/people/zoriana-orestivna-lutsyshyn.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "lutsyshyn-oleh-orestovych",
+    "name": "Олег Орестович Луцишин",
+    "role": "кандидат економічних наук, доцент",
+    "workplace": "Директор навчально-наукового інституту креативних студій Західноукраїнського національного університету, кафедра фінансового менеджменту та страхування",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "olegkalyna@gmail.com",
+    "emailAlt": "olegkalyna@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 340 33 70",
+        "tel": "+380673403370"
+      }
+    ],
+    "birth": "18.01.1975",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/lutsyshyn-oleh-orestovych.png",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "ivanenko-liudmyla-oleksandrivna",
+    "name": "Іваненко Олександрівна Людмила",
+    "role": "державний експерт експертної групи з вдосконалення управління системою та закладами вищої освіти директорату вищої освіти та освіти дорослих",
+    "workplace": "Міністерство освіти і науки України",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "l.ivanenko@karazin.ua",
+    "emailAlt": "l.ivanenko@karazin.ua",
+    "phone": [
+      {
+        "display": "+380 66 700 68 59",
+        "tel": "+380667006859"
+      }
+    ],
+    "birth": "08.07.1971",
+    "joined": "2023",
+    "basis": "Заява",
+    "photo": "/people/ivanenko-liudmyla-oleksandrivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "martyniuk-olha-vasylivna",
+    "name": "Ольга Василівна Мартинюк",
+    "role": "Декан факультету математики та інформатики, доктор фізико-математичних наук, професор",
+    "workplace": "Чернівецький національний університет імені Юрія Федьковича",
+    "city": "Чернівці",
+    "cityId": "chernivtsi",
+    "email": "alfaolga1@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 183 41 93",
+        "tel": "+380501834193"
+      }
+    ],
+    "birth": "22.08.1976",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "/people/martyniuk-olha-vasylivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-fedorivna-marchenko",
+    "name": "Ірина Федорівна Марченко",
+    "role": "доцент, кандидат технічних наук",
+    "workplace": "Приазовський державний технічний університет Декан соціально-гуманітарного факультету",
+    "city": "Умань",
+    "cityId": null,
+    "email": "Irsa665@gmail.com",
+    "emailAlt": "Irsa665@gmail.com",
+    "phone": [
+      {
+        "display": "+380 97 462 43 46",
+        "tel": "+380974624346"
+      }
+    ],
+    "birth": "26.07.1966",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "liudmyla-oleksandrivna-matveichuk",
+    "name": "Людмила Олександрівна Матвейчук",
+    "role": "Радник податкової служби 3 рангу, професор кафедри публічного управління та адміністрування, доктор наук з державного управління, кандидат економічних наук, доцент",
+    "workplace": "Хмельницький університет управління та права імені Леоніда Юзькова",
+    "city": "Хмельницький",
+    "cityId": null,
+    "email": "sla.kpnu@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 67 612 34 60",
+        "tel": "+380676123460"
+      }
+    ],
+    "birth": "",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "serhij-serhijovych-makhnovskyj",
+    "name": "Сергій Сергійович Махновський",
+    "role": "канд.пед.наук, начальник ВРОіСП та ЕВМ",
+    "workplace": "Харківський національний університет імені В.Н. Каразіна",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "ssmakhno@gmail.com",
+    "emailAlt": "makhnovskiy@karazin.ua",
+    "phone": [
+      {
+        "display": "+380 66 716 04 59",
+        "tel": "+380667160459"
+      }
+    ],
+    "birth": "21.03.1980",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/serhij-serhijovych-makhnovskyj.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "hanna-ihorivna-melehanych",
+    "name": "Ганна Ігорівна Мелеганич",
+    "role": "кандидат політичних наук, доцент",
+    "workplace": "доцент кафедри міжнародних студій та суспільних комунікацій, директор Центру сталого розвитку ДВНЗ \"Ужгородський національний університет\"",
+    "city": "Ужгород",
+    "cityId": "uzhhorod",
+    "email": "melgi@ukr.net",
+    "emailAlt": "melehanych.hanna@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 909 30 18",
+        "tel": "+380509093018"
+      }
+    ],
+    "birth": "06.09.1985",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/hanna-ihorivna-melehanych.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olena-serhiivna-melnyk",
+    "name": "Олена Сергіївна Мельник",
+    "role": "Кандидат технічних наук, доцент",
+    "workplace": "Сумський державний університет",
+    "city": "Суми",
+    "cityId": "sumy",
+    "email": "olena_melnyk12@ukr.net",
+    "emailAlt": "melnyk.olena12@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 132 74 06",
+        "tel": "+380501327406"
+      }
+    ],
+    "birth": "12.12.1984",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/olena-serhiivna-melnyk.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "viktoriia-ivanivna-meniajlo",
+    "name": "Вікторія Іванівна Меняйло",
+    "role": "доктор педагогічних наук, професор",
+    "workplace": "професор кафедри загальної та прикладної фізики Запорізького національного університету",
+    "city": "Запоріжжя",
+    "cityId": "zaporizhzhia",
+    "email": "meniailo16@gmail.com",
+    "emailAlt": "meniailo@st.znu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 97 543 03 73",
+        "tel": "+380975430373"
+      }
+    ],
+    "birth": "07.03.1970",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/viktoriia-ivanivna-meniajlo.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "hanna-iakivna-mytrofanova",
+    "name": "Ганна Яківна Митрофанова",
+    "role": "завідувач кафедри інноваційного менеджменту та фінансової аналітики, доцент",
+    "workplace": "Університет імені Альфреда Нобеля",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "gglukha@duan.edu.ua",
+    "emailAlt": "gglukha@duan.edu.ua",
+    "phone": [
+      {
+        "display": "+380 67 567 02 79",
+        "tel": "+380675670279"
+      }
+    ],
+    "birth": "01.04.1972",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "halyna-iosypivna-mykhailyshyn",
+    "name": "Галина Йосипівна Михайлишин",
+    "role": "Професор кафедри соціальної педагогіки та соціальної роботи",
+    "workplace": "Карпатський національний університет імені Василя Стефаника",
+    "city": "Івано-Франківськ",
+    "cityId": "ivanofrankivsk",
+    "email": "halyna.mykhailyshyn@pnu.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 678 09 40",
+        "tel": "+380506780940"
+      }
+    ],
+    "birth": "16.05.1960",
+    "joined": "2023",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "valeriia-robertivna-miliaieva",
+    "name": "Валерія Робертівна Міляєва",
+    "role": "професор, доктор психологічних наук",
+    "workplace": "професор кафедри управління Київського університету імені Бориса Грінченка, професор , доктор психологічних наук",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "v.miliaieva@kubg.edu.ua",
+    "emailAlt": "v.miliaieva@kubg.edu.ua",
+    "phone": [
+      {
+        "display": "+380 66 811 93 66",
+        "tel": "+380668119366"
+      }
+    ],
+    "birth": "30.04.1972",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/valeriia-robertivna-miliaieva.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olha-iuriivna-miroshnychenko",
+    "name": "Ольга Юріївна Мірошниченко",
+    "role": "доцент, кандидат економічних наук",
+    "workplace": "Київський національний університет імені Тараса Шевченка",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "olgamir.ua@gmail.com",
+    "emailAlt": "olgamir@knu.ua",
+    "phone": [
+      {
+        "display": "+380 50 822 47 62",
+        "tel": "+380508224762"
+      }
+    ],
+    "birth": "",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "vasyl-mykolaiovych-moisiienko",
+    "name": "Василь Миколайович Мойсієнко",
+    "role": "кандидат історичних наук, професор",
+    "workplace": "перший проректор Черкаського національного університету імені Богдана Хмельницького",
+    "city": "Черкаси",
+    "cityId": "cherkasy",
+    "email": "moysiyenko@gmail.com",
+    "emailAlt": "moyseenko@ukr/net",
+    "phone": [
+      {
+        "display": "+380 50 440 66 00",
+        "tel": "+380504406600"
+      }
+    ],
+    "birth": "24.07.1965",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "ellana-iuriivna-molchanova",
+    "name": "Еллана Юріївна Молчанова",
+    "role": "к.е.н., доц., начальник відділу грантових проєктів",
+    "workplace": "Державний торговельно-економічний університет",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "ellanam@ukr.net",
+    "emailAlt": "ellana.molchanova@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 274 93 85",
+        "tel": "+380672749385"
+      }
+    ],
+    "birth": "",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/ellana-iuriivna-molchanova.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "natalia-volodymyrivna-morkun",
+    "name": "Наталя Володимирівна Моркун",
+    "role": "доктор технічних наук, професор",
+    "workplace": "завідувач кафедри автоматизації, комп'ютерних наук і технологій, Криворізький національний університет",
+    "city": "Кривий Ріг",
+    "cityId": null,
+    "email": "nmorkun@knu.edu.ua",
+    "emailAlt": "nmorkun@gmail.com",
+    "phone": [
+      {
+        "display": "+380 97 555 46 33",
+        "tel": "+380975554633"
+      }
+    ],
+    "birth": "07.12.1979",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iuliia-iuzefivna-moroz",
+    "name": "Юлія Юзефівна Мороз",
+    "role": "доктор економічних наук, професор, завідувач кафедри бухгалтерського обліку, оподаткування та аудиту",
+    "workplace": "Поліський національний університет",
+    "city": "Житомир",
+    "cityId": "zhytomyr",
+    "email": "morozyy@ukr.net",
+    "emailAlt": "morozyy2806@gmail.com",
+    "phone": [
+      {
+        "display": "+380 63 816 31 92",
+        "tel": "+380638163192"
+      }
+    ],
+    "birth": "28.06.1977",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olha-stanislavivna-morozova",
+    "name": "Ольга Станіславівна Морозова",
+    "role": "доктор історичних наук, професор бвз, в.о.зав.кафедри соціології і політології",
+    "workplace": "Чорноморський національний університет імені Петра Могили",
+    "city": "Миколаїв",
+    "cityId": "mykolaiv",
+    "email": "olga_chdu@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 66 347 73 03",
+        "tel": "+380663477303"
+      }
+    ],
+    "birth": "27.12.1978",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oleksandra-mykolaivna-moskalenko",
+    "name": "Олександра Миколаївна Москаленко",
+    "role": "доктор економічних наук, професор",
+    "workplace": "ДВНЗ \"Київський націонашльний економічний університет імені Вадима Гетьмана\"",
+    "city": "Київська область",
+    "cityId": null,
+    "email": "oleksandra.moskalenko@kneu.edu.ua",
+    "emailAlt": "alexmoskalenko@ukr.net",
+    "phone": [
+      {
+        "display": "+380 97 764 52 30",
+        "tel": "+380977645230"
+      }
+    ],
+    "birth": "11.06.1983",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/oleksandra-mykolaivna-moskalenko.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "hanna-viacheslavivna-muzychenko",
+    "name": "Ганна В'ячеславівна Музиченко",
+    "role": "Доктор політичних наук, професор, проректор з наукової роботи, професор кафедри політичних наук і права",
+    "workplace": "ДЗ \"Південноукраїнський національний педагогічний університет імені К. Д. Ушинського\"",
+    "city": "Одеса",
+    "cityId": "odesa",
+    "email": "gannamuzychenko@gmail.com",
+    "emailAlt": "muzychenko@pdpu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 50 665 93 16",
+        "tel": "+380506659316"
+      }
+    ],
+    "birth": "22.07.1975",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "tetiana-leontiivna-nahorniak",
+    "name": "Тетяна Леонтіївна Нагорняк",
+    "role": "деканка \"Києво-Могилянської школи професійної та неперервної освіти\", докторка політичних наук, професорка",
+    "workplace": "Національний університет Києво-Могилянська академія",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "t.nagornyak@ukma.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 976 52 82",
+        "tel": "+380509765282"
+      }
+    ],
+    "birth": "29.11.1972",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "/people/tetiana-leontiivna-nahorniak.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "neonila-stepanivna-nakonechna",
+    "name": "Неоніла Степанівна Наконечна",
+    "role": "помічник ректора (із забезпечення якості освіти)",
+    "workplace": "Національна академія Служби безпеки України",
+    "city": "",
+    "cityId": null,
+    "email": "n.nakonechna@gmail/com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 63 818 57 52",
+        "tel": "+380638185752"
+      }
+    ],
+    "birth": "10.06.1974",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "svitlana-ivanivna-nestulia",
+    "name": "Світлана Іванівна Нестуля",
+    "role": "директор навчально-наукового інституту лідерства",
+    "workplace": "ВНЗ Укоопспілки Полтавський університет економіки і торгівл",
+    "city": "Полтава",
+    "cityId": "poltava",
+    "email": "snesulua@gmail.com",
+    "emailAlt": "snestulya@gmail.com",
+    "phone": [
+      {
+        "display": "+380 99 944 36 56",
+        "tel": "+380999443656"
+      }
+    ],
+    "birth": "21.06.1962",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-serhiivna-nechitailo",
+    "name": "Ірина Сергіївна Нечітайло",
+    "role": "д-р соціол. наук, професор",
+    "workplace": "Харківський національний університет внутрішніх справ",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "nechit@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 96 291 99 23",
+        "tel": "+380962919923"
+      }
+    ],
+    "birth": "21.01.1980",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "kyrylo-dmytrovych-nikolaiev",
+    "name": "Кирило Дмитрович Ніколаєв",
+    "role": "к.с-г. н., доцент",
+    "workplace": "заступник Голови Правління ГО \"Інноваційний університет\"",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "nikolaev.kiril@gmail.com",
+    "emailAlt": "nikolaev.kirill@gmail.com",
+    "phone": [
+      {
+        "display": "+380 66 760 18 02",
+        "tel": "+380667601802"
+      }
+    ],
+    "birth": "28.11.1982",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/kyrylo-dmytrovych-nikolaiev.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "tetiana-viktorivna-oriekhova",
+    "name": "Тетяна Вікторівна Орєхова",
+    "role": "доктор економічних наук, професор, декан економічного факультету",
+    "workplace": "Донецького національного університету імені Василя Стуса",
+    "city": "Донецьк",
+    "cityId": "donetsk",
+    "email": "t.oriekhova@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 547 68 84",
+        "tel": "+380505476884"
+      }
+    ],
+    "birth": "09.04.1972",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "anna-oleksandrivna-osmolovska",
+    "name": "Анна Олександрівна Осмоловська",
+    "role": "",
+    "workplace": "Донецький національний уіверситет імені Василя Стуса",
+    "city": "Вінниця",
+    "cityId": "vinnytsia",
+    "email": "annaosmolovska@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 717 61 67",
+        "tel": "+380507176167"
+      }
+    ],
+    "birth": "28.10.1989",
+    "joined": "2024",
+    "basis": "Заява",
+    "photo": "/people/anna-oleksandrivna-osmolovska.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "pavlychenko-artem-volodymyrovych",
+    "name": "Артем Володимирович Павличенко",
+    "role": "Перший проректор, кандидат біологічних наук, доктор технічних наук, професор,",
+    "workplace": "Національного технічного університету \"Дніпровська політехніка\"",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "pavlichenko.a.v@nmu.one",
+    "emailAlt": "",
+    "phone": [],
+    "birth": "06.08.1978",
+    "joined": "2023",
+    "basis": "Заява",
+    "photo": "/people/pavlychenko-artem-volodymyrovych.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oleh-vitaliiovych-pasko",
+    "name": "Олег Віталійович Пасько",
+    "role": "Кандидат економічних наук, доцент",
+    "workplace": "Сумський національний аграрний університет",
+    "city": "Суми",
+    "cityId": "sumy",
+    "email": "pasko.ov@gmail.com",
+    "emailAlt": "pasko.ov@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 307 31 38",
+        "tel": "+380503073138"
+      }
+    ],
+    "birth": "29.08.1978",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "nataliia-mykhailivna-penkina",
+    "name": "Наталія Михайлівна Пенкіна",
+    "role": "Декан факультету управління, торговельно-підприємницькою та митною діяльністю, кандидат технічних наук, доцент",
+    "workplace": "Державний біотехнологічний університет",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "penkinanatali77@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 67 260 97 23",
+        "tel": "+380672609723"
+      }
+    ],
+    "birth": "30.05.1905",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "liudmyla-mykhailivna-perperi",
+    "name": "Людмила Михайлівна Перпері",
+    "role": "к.т.н., доцент кафедри цифрових технологій в інжинірингу",
+    "workplace": "Національний університет \"Одеська політехніка\"",
+    "city": "Одеса",
+    "cityId": "odesa",
+    "email": "plm.mvms@gmail.com",
+    "emailAlt": "plm.mvms@gmail.com",
+    "phone": [
+      {
+        "display": "+380 96 310 32 12",
+        "tel": "+380963103212"
+      }
+    ],
+    "birth": "10.08.1978",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iurij-mykolajovych-petrushenko",
+    "name": "Юрій Миколайович Петрушенко",
+    "role": "Завідувач кафедри міжнародних економічних відносин, доктор економічних наук, професор",
+    "workplace": "Сумський державний університет",
+    "city": "Суми",
+    "cityId": "sumy",
+    "email": "y.petrushenko@biem.sumdu.edu.ua",
+    "emailAlt": "yuriy.petrushenko@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 973 65 25",
+        "tel": "+380509736525"
+      }
+    ],
+    "birth": "26.10.1977",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "/people/iurij-mykolajovych-petrushenko.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "ievhen-oleksandrovych-plotnikov",
+    "name": "Євген Олександрович Плотніков",
+    "role": "к.п.н., доцент",
+    "workplace": "Ніжинський державний університет імені Миколи Гоголя",
+    "city": "Ніжин",
+    "cityId": null,
+    "email": "plotnikov@ndn.edu.ua",
+    "emailAlt": "plotnikov@ndu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 96 631 03 67",
+        "tel": "+380966310367"
+      }
+    ],
+    "birth": "05.02.1982",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "kostiantyn-mykhajlovych-pokotylo",
+    "name": "Костянтин Михайлович Покотило",
+    "role": "Заступник декана архітектурного факультеткандидат філософських наук,доцент",
+    "workplace": "Київський національний університет будівництва i архітектури",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "pokotilom@hotmail.com",
+    "emailAlt": "pokotylokm@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 707 63 81",
+        "tel": "+380677076381"
+      }
+    ],
+    "birth": "01.01.1969",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/kostiantyn-mykhajlovych-pokotylo.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "polishchuk-ievheniia-anatoliivna",
+    "name": "Євгенія Анатоліївна Поліщук",
+    "role": "д.е.н., професор",
+    "workplace": "ДВНЗ \"Київський національний економічний університет імені Вадима Гетьмана\"",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "polishchuk@kneu.edu.ua",
+    "emailAlt": "polishchuk@kneu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 97 705 27 33",
+        "tel": "+380977052733"
+      }
+    ],
+    "birth": "01.02.1983",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/polishchuk-ievheniia-anatoliivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "polishchuk-olena-tymofiivna",
+    "name": "Олена Тимофіївна Поліщук",
+    "role": "доцент кафедри підприємництва, корпоративної та просторової економіки, кандидат економічних наук",
+    "workplace": "Донецький національний університет імені Василя Стуса",
+    "city": "Вінниця",
+    "cityId": "vinnytsia",
+    "email": "o-polishchuk@ukr.net",
+    "emailAlt": "o-polishchuk@ukr.net",
+    "phone": [
+      {
+        "display": "+380 97 722 88 54",
+        "tel": "+380977228854"
+      }
+    ],
+    "birth": "15.04.1984",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/polishchuk-olena-tymofiivna.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "iryna-petrivna-potapiuk",
+    "name": "Ірина Петрівна Потапюк",
+    "role": "Доцент кафедри менеджменту ім. І.А. Маркіної, кандидат економічних наук, доцент",
+    "workplace": "Полтавський державний аграрний університет",
+    "city": "Полтава",
+    "cityId": "poltava",
+    "email": "irinapotapiuk@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 136 03 22",
+        "tel": "+380501360322"
+      }
+    ],
+    "birth": "18.14.1987",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oleksandr-serhijovych-pryjmenko",
+    "name": "Олександр Сергійович Прийменко",
+    "role": "кандидат юридичних наук, доцент",
+    "workplace": "проректор з науково-педагогічної роботи та міжнародних зв'язків Харківського національного університету мистецтв імені І.П. Котляревського",
+    "city": "Харків",
+    "cityId": "kharkiv",
+    "email": "alex_priymenko@ukr.net",
+    "emailAlt": "oleksandr.pryimenko@gmail.com",
+    "phone": [
+      {
+        "display": "+380 68 118 55 26",
+        "tel": "+380681185526"
+      }
+    ],
+    "birth": "31.07.1985",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/oleksandr-serhijovych-pryjmenko.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "taras-ievhenovych-rak",
+    "name": "Тарас Євгенович Рак",
+    "role": "доктор технічних наук, доцент, проректор",
+    "workplace": "ПЗВО \"ІТ СТЕП Університет\"",
+    "city": "Львів",
+    "cityId": "lviv",
+    "email": "rak.taras74@gmail.com",
+    "emailAlt": "taras.rak@itstep.org",
+    "phone": [
+      {
+        "display": "+380 67 673 90 64",
+        "tel": "+380676739064"
+      }
+    ],
+    "birth": "29.04.1974",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "/people/taras-ievhenovych-rak.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "inna-mykolaivna-riepina",
+    "name": "Інна Миколаївна Рєпіна",
+    "role": "д.е.н., професор",
+    "workplace": "завідувач кафедри бізнес-економіки та підприємництва Київський національний економічний університет імені Вадима Гетьмана",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "rephousenew@gmail.com",
+    "emailAlt": "rephousenew@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 927 67 93",
+        "tel": "+380509276793"
+      }
+    ],
+    "birth": "30.12.1970",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "dariia-oleksandrivna-rzhevska",
+    "name": "Дарія Олександрівна Ржевська",
+    "role": "Доцент кафедри іноземних мов та перекладу, кандидат філологічних наук",
+    "workplace": "Національний університет «Київський авіаційний інститут»",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "by_odry@yahoo.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 96 736 16 98",
+        "tel": "+380967361698"
+      }
+    ],
+    "birth": "04.09.1987",
+    "joined": "2026",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "viktoriia-anatoliivna-rudyk",
+    "name": "Вікторія Анатоліївна Рудик",
+    "role": "завідувач кафедри",
+    "workplace": "Чернігівський націонанальний технологічний університет",
+    "city": "Чернігів",
+    "cityId": null,
+    "email": "viktoriiarudyk@ukr.net",
+    "emailAlt": "viktoriiarudyk@ukr.net",
+    "phone": [
+      {
+        "display": "+380 50 909 86 18",
+        "tel": "+380509098618"
+      }
+    ],
+    "birth": "09.08.1981",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "kateryna-oleksiivna-rusakova",
+    "name": "Катерина Олексіївна Русакова",
+    "role": "Аспірант, викладач кафедри порівняльної філології східних та англомовних країн",
+    "workplace": "Дніпровського національного університету імені Олеся Гончара",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "rusakova9925@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 99 270 85 24",
+        "tel": "+380992708524"
+      }
+    ],
+    "birth": "25.07.1999",
+    "joined": "2026",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "tetiana-fedorivna-riabovolyk",
+    "name": "Тетяна Федорівна Рябоволик",
+    "role": "Завідувач кафедри економіки, менеджменту та комерційної діяльності, кандидат економічних наук, доцент",
+    "workplace": "Центральноукраїнський національний технічний університет",
+    "city": "Кропивницький",
+    "cityId": null,
+    "email": "Ryabovolik@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 087 19 13",
+        "tel": "+380500871913"
+      }
+    ],
+    "birth": "13.05.1983",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "uliana-iaroslavivna-sadova",
+    "name": "Уляна Ярославівна Садова",
+    "role": "доктор економічних наук, професор",
+    "workplace": "Національний університет \"Львівська політехніка\"",
+    "city": "Львів",
+    "cityId": "lviv",
+    "email": "sadlu2020@gmail.com",
+    "emailAlt": "uliana.y.sadova@lpnu.ua",
+    "phone": [
+      {
+        "display": "+380 50 555 78 00",
+        "tel": "+380505557800"
+      }
+    ],
+    "birth": "19.04.1961",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oleksandr-hryhorovych-samoilenko",
+    "name": "Олександр Григорович Самойленко",
+    "role": "Кандидат історичних наук, доцент кафедри всесвітньої історії та міжнародних відносин,",
+    "workplace": "Ні́жинський держа́вний університе́т і́мені Мико́ли Го́голя, ректор",
+    "city": "",
+    "cityId": null,
+    "email": "osamoilenko1@gmail.com",
+    "emailAlt": "osamoilenko1@gmail.com",
+    "phone": [
+      {
+        "display": "+380 97 707 40 07",
+        "tel": "+380977074007"
+      }
+    ],
+    "birth": "17.04.1970",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "vita-zenoviivna-semaniuk",
+    "name": "Віта Зеновіївна Семанюк",
+    "role": "Начальник науково-дослідної частини, доктор економічних наук, професор",
+    "workplace": "Західноукраїнський національний університет",
+    "city": "Тернопіль",
+    "cityId": "ternopil",
+    "email": "v.Semaniuk@wunu.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 98 834 03 38",
+        "tel": "+380988340338"
+      }
+    ],
+    "birth": "05.06.1978",
+    "joined": "2026",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "inna-andriivna-semenets-orlova",
+    "name": "Інна Андріївна Семенець-Орлова",
+    "role": "Доктор наук з державного управління, доцент",
+    "workplace": "директор Центру організації наукової роботи та інновацій в освітньому процесі, завідувач кафедри публічного адміністрування, Міжрегіональна академія управління персоналом",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "sementsorlova@gmail.com",
+    "emailAlt": "innaorlova@ukr.net",
+    "phone": [
+      {
+        "display": "+380 98 556 03 78",
+        "tel": "+380985560378"
+      },
+      {
+        "display": "+380 73 440 25 26",
+        "tel": "+380734402526"
+      }
+    ],
+    "birth": "08.05.1987",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/inna-andriivna-semenets-orlova.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olena-mykolaivna-semenoh",
+    "name": "Олена Миколаївна Семеног",
+    "role": "Доктор педагогічних наук, професор",
+    "workplace": "Завідувач кафедри української мови і літератури Сумського державного педагогічного університету імені А.С.Макаренка",
+    "city": "Суми",
+    "cityId": "sumy",
+    "email": "olenasemenog@gmail.com",
+    "emailAlt": "olenasemenog@gmail.com",
+    "phone": [
+      {
+        "display": "+380 99 182 73 29",
+        "tel": "+380991827329"
+      }
+    ],
+    "birth": "03.02.1963",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/olena-mykolaivna-semenoh.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-mykolaivna-serebrianska",
+    "name": "Ірина Миколаївна Серебрянська",
+    "role": "доктор філологічних наук, професор",
+    "workplace": "професор кафедри прикладної лінгвістики Ніжинського державного університету імені Миколи Гоголя",
+    "city": "Суми",
+    "cityId": "sumy",
+    "email": "serebryanska@ukr.net",
+    "emailAlt": "serebryanska516@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 908 00 60",
+        "tel": "+380509080060"
+      }
+    ],
+    "birth": "03.04.1978",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/iryna-mykolaivna-serebrianska.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olena-volodymyrivna-syzonenko",
+    "name": "Олена Володимирівна Сизоненко",
+    "role": "Кандидат економічних наук, доцент",
+    "workplace": "Національного університету «Чернігівська політехніка»",
+    "city": "Чернігів",
+    "cityId": null,
+    "email": "olena_syzonenko@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 99 070 61 56",
+        "tel": "+380990706156"
+      }
+    ],
+    "birth": "17.03.1981",
+    "joined": "2024",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "anastasiia-oleksiivna-simakhova",
+    "name": "Анастасія Олексіївна Сімахова",
+    "role": "доктор економічних наук, професор",
+    "workplace": "професор кафедри бізнес-аналітики та цифрової економіки Державного некомерційного підприємства \"Державний університет \"Київський авіаційний інститут\"",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "naffann@i.ua",
+    "emailAlt": "natturlix@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 481 63 33",
+        "tel": "+380504816333"
+      }
+    ],
+    "birth": "02.07.1988",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/anastasiia-oleksiivna-simakhova.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "iryna-bohdanivna-skakalska",
+    "name": "Ірина Богданівна Скакальська",
+    "role": "Доктор історичних наук, професор",
+    "workplace": "Завідувач кафедрою історії та методики навчання Кременецької обласної гуманітарно-педагогічної академії ім. Тараса Шевченка",
+    "city": "Кременець",
+    "cityId": null,
+    "email": "irunas@ukr.net",
+    "emailAlt": "skakalska.irina@gmail.com",
+    "phone": [
+      {
+        "display": "+380 97 665 46 23",
+        "tel": "+380976654623"
+      }
+    ],
+    "birth": "14.05.1977",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/iryna-bohdanivna-skakalska.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-dmytrivna-skliar",
+    "name": "Ірина Дмитрівна Скляр",
+    "role": "к.е.н., доцент кафедри менеджменту, завідувачка відділу якості освіти, ліцензування та акредитації",
+    "workplace": "Сумський національний аграрний університет",
+    "city": "Суми",
+    "cityId": "sumy",
+    "email": "skliar.ida@gmail.com",
+    "emailAlt": "skliar.ida@gmail.com",
+    "phone": [
+      {
+        "display": "+380 95 615 84 17",
+        "tel": "+380956158417"
+      }
+    ],
+    "birth": "29.01.1978",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "marian-ostapovych-slabinoha",
+    "name": "Мар'ян Остапович Слабінога",
+    "role": "Доцент кафедри комп'ютерних систем і мереж, кандидат технічних наук, доцент",
+    "workplace": "Івано-Франківський національний технічний університет нафти і газу",
+    "city": "Івано-Франківськ",
+    "cityId": "ivanofrankivsk",
+    "email": "mslabinoha@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 97 965 26 63",
+        "tel": "+380979652663"
+      }
+    ],
+    "birth": "15.08.1990",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-andriivna-slipukhina",
+    "name": "Ірина Андріївна Сліпухіна",
+    "role": "Доктор педагогічних наук, професор",
+    "workplace": "Головний науковий співробітник відділу створення навчально-тематичних систем знань Національного центру \"Мала академія наук України\", професор кафедри загальної та прикладної фізики Національного авіаційного університету",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "slipukhina2015@gmail.com",
+    "emailAlt": "slipukhina@i.ua",
+    "phone": [
+      {
+        "display": "+380 67 244 48 96",
+        "tel": "+380672444896"
+      }
+    ],
+    "birth": "01.01.1970",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/iryna-andriivna-slipukhina.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "olena-valentynivna-smyntyna",
+    "name": "Олена Валентинівна Сминтина",
+    "role": "доктор історичних наук, професор",
+    "workplace": "Зав. кафедрою археології та етнології України та керівник Центру історії та культури Італії імені Дж. Гарібальді Одеського національного університету імені І. І. Мечникова",
+    "city": "Одеса",
+    "cityId": "odesa",
+    "email": "smyntyna_olena@onu.edu.ua",
+    "emailAlt": "smyntyna_olena@onu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 67 786 32 47",
+        "tel": "+380677863247"
+      }
+    ],
+    "birth": "28.07.1972",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/olena-valentynivna-smyntyna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "nataliia-mykolaivna-solomianiuk",
+    "name": "Наталія Миколаївна Соломянюк",
+    "role": "доктор економічних наук, професор",
+    "workplace": "АнтиШкола комунікації \"Цукор\"",
+    "city": "",
+    "cityId": null,
+    "email": "nsolomianiuk@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 383 08 87",
+        "tel": "+380503830887"
+      }
+    ],
+    "birth": "21.04.1978",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-fedorivna-solonets",
+    "name": "Ірина Федорівна Солонець",
+    "role": "",
+    "workplace": "Карпатський національний університет імені Василя Стефаника",
+    "city": "Івано-Франківськ",
+    "cityId": "ivanofrankivsk",
+    "email": "iryna.solonets@pnu.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 95 720 63 74",
+        "tel": "+380957206374"
+      }
+    ],
+    "birth": "31.01.1983",
+    "joined": "2023",
+    "basis": "Заява",
+    "photo": "/people/iryna-fedorivna-solonets.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "stepura-tetiana-mykhajlivna",
+    "name": "Тетяна Михайлівна Степура",
+    "role": "доктор економічних наук, доцент",
+    "workplace": "Національний університет \"Львівська політехніка\"",
+    "city": "Львів",
+    "cityId": "lviv",
+    "email": "tetyana.stepura@gmail.com",
+    "emailAlt": "tetiana.m.stepura@lpnu.ua",
+    "phone": [
+      {
+        "display": "+380 67 368 66 30",
+        "tel": "+380673686630"
+      }
+    ],
+    "birth": "02.12.1972",
+    "joined": "2023",
+    "basis": "Заява",
+    "photo": "/people/stepura-tetiana-mykhajlivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "1343-2",
+    "name": "Володимир Володимирович Стефінін",
+    "role": "кандидат економічних наук, доцент кафедри підприємництва, торгівлі та прикладної економіки, заступник завідувача кафедриіз наукової роботи",
+    "workplace": "Карпатський національний Університет імені Василя Стефаника",
+    "city": "Івано-Франківськ",
+    "cityId": "ivanofrankivsk",
+    "email": "stefinin.v@gmail.com",
+    "emailAlt": "stefinin.v@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 299 21 71",
+        "tel": "+380672992171"
+      }
+    ],
+    "birth": "05.09.1982",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/1343-2.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "andrii-vasylovych-stoika",
+    "name": "Андрій Васильович Стойка",
+    "role": "професор кафедри марткетингу та туризму",
+    "workplace": "Маріупольскій державний університет",
+    "city": "Маріуполь",
+    "cityId": null,
+    "email": "andreystoyka@gmail.com",
+    "emailAlt": "a.stoika@mdu.in.ua",
+    "phone": [
+      {
+        "display": "+380 50 326 62 66",
+        "tel": "+380503266266"
+      }
+    ],
+    "birth": "06.06.1977",
+    "joined": "2023",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "tarasenko-oksana-volodymyrivna",
+    "name": "Оксана Володимирівна Тарасенко",
+    "role": "Канд. фіз.-мат. наук, доцент, перший проректор, проректор з науково-педагогічної роботи",
+    "workplace": "Ніжинський державний університет імені Миколи Гоголя",
+    "city": "Ніжин",
+    "cityId": null,
+    "email": "oxana.tarasenko@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 67 931 55 05",
+        "tel": "+380679315505"
+      }
+    ],
+    "birth": "17.05.1983",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "/people/tarasenko-oksana-volodymyrivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oksana-anatoliivna-tashkinova",
+    "name": "Оксана Анатоліівна Ташкінова",
+    "role": "к.соціол.н., доцент",
+    "workplace": "зав.кафедри соціології та соціальної роботи ДВНЗ \"Приазовський державний технічний уніеврситет\"",
+    "city": "Маріуполь",
+    "cityId": null,
+    "email": "Tashkinovaks@gmail.com",
+    "emailAlt": "Tashkinovaks@gmail.com",
+    "phone": [
+      {
+        "display": "+380 96 929 65 40",
+        "tel": "+380969296540"
+      }
+    ],
+    "birth": "15.07.1986",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "svitlana-volodymyrivna-tezikova",
+    "name": "Світлана Володимирівна Тезікова",
+    "role": "кандидат педагогічних наук, доцент",
+    "workplace": "Ніжинський державний університет імені Миколи Гоголя",
+    "city": "Ніжин",
+    "cityId": null,
+    "email": "tezikova@ndu.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 96 657 98 69",
+        "tel": "+380966579869"
+      }
+    ],
+    "birth": "24.03.0196",
+    "joined": "2024",
+    "basis": "Заява",
+    "photo": "/people/svitlana-volodymyrivna-tezikova.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "dar-ia-volodymyrivna-tkach",
+    "name": "Дар'я Володимирівна Ткач",
+    "role": "к.т.н., доцент",
+    "workplace": "Національний університет \"Запорізька політехніка\"",
+    "city": "Мелітополь",
+    "cityId": null,
+    "email": "odarka_ua@hotmail.com",
+    "emailAlt": "darynka.odarkivna@gmail.com",
+    "phone": [
+      {
+        "display": "+380 96 368 29 86",
+        "tel": "+380963682986"
+      }
+    ],
+    "birth": "13.03.1980",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/dar-ia-volodymyrivna-tkach.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "liudmyla-mykhajlivna-tokarchuk-zilkovska",
+    "name": "Людмила Михайлівна Токарчук (Зілковська)",
+    "role": "д.ю.н., доцент, професор кафедри цивільно-правових дисциплін, Заслужений юрист України",
+    "workplace": "Декан економіко-правового факультету Одеського національного університету імені І.І.Мечникова",
+    "city": "Одеса",
+    "cityId": "odesa",
+    "email": "zilkovska@urkr.net",
+    "emailAlt": "zilkovska@onu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 50 395 48 11",
+        "tel": "+380503954811"
+      }
+    ],
+    "birth": "01.09.1963",
+    "joined": "22019",
+    "basis": "Заява",
+    "photo": "/people/liudmyla-mykhajlivna-tokarchuk-zilkovska.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-mykhailivna-trunina",
+    "name": "Ірина Михайлівна Труніна",
+    "role": "Завідувач кафедри менеджменту і маркетингу, доктор економічних наук, професор",
+    "workplace": "Кременчуцький національний університет імені Михайла Остроградського",
+    "city": "Кременчук",
+    "cityId": null,
+    "email": "truninairina0@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 520 64 48",
+        "tel": "+380505206448"
+      }
+    ],
+    "birth": "12.05.1969",
+    "joined": "2026",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "liliia-vadymivna-turovska",
+    "name": "Лілія Вадимівна Туровська",
+    "role": "Проректор з науково-педагогічної роботи і міжнародної діяльності, кандидат хімічних наук, доцент",
+    "workplace": "Карпатський національний університет імені Василя Стефаника",
+    "city": "Івано-Франківськ",
+    "cityId": "ivanofrankivsk",
+    "email": "liliia.turovska@cnu.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 95 496 38 87",
+        "tel": "+380954963887"
+      }
+    ],
+    "birth": "21.10.1987",
+    "joined": "2026",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-mykhajlivna-udovyk",
+    "name": "Ірина Михайлівна Удовик",
+    "role": "к.т.н., доцент, зав. каф. програмного забезпечення комп'ютерних систем",
+    "workplace": "НТУ \"Дніпровська політехніка\"",
+    "city": "Дніпро",
+    "cityId": "dnipro",
+    "email": "udovik.im@gmail.com",
+    "emailAlt": "udovik.im@gmail.com",
+    "phone": [
+      {
+        "display": "+380 67 101 89 29",
+        "tel": "+380671018929"
+      }
+    ],
+    "birth": "09.05.1980",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/iryna-mykhajlivna-udovyk.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "antonina-ivanivna-farion-melnyk",
+    "name": "Антоніна Іванівна Фаріон-Мельник",
+    "role": "к.е.н., доцент.",
+    "workplace": "доцен кафедри кримінального права та процесу і правоохоронної діяльності Західноукраїнського національного університету",
+    "city": "",
+    "cityId": null,
+    "email": "secretmailantonina_@ukr.net",
+    "emailAlt": "fantoninaivania@gmail.com",
+    "phone": [
+      {
+        "display": "+380 96 558 77 72",
+        "tel": "+380965587772"
+      }
+    ],
+    "birth": "17.11.1985",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "serhii-valentynovych-fedoniuk",
+    "name": "Сергій Валентинович Федонюк",
+    "role": "доктор політичних наук, доцент",
+    "workplace": "Волинського національного університету імені Лесі Українки",
+    "city": "Луцьк",
+    "cityId": "lutsk",
+    "email": "fediniuks@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 438 09 00",
+        "tel": "+380504380900"
+      }
+    ],
+    "birth": "18.06.1971",
+    "joined": "2024",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "taras-volodymyrovych-finikov",
+    "name": "Тарас Володимирович Фініков",
+    "role": "професор, кандидат історичних наук",
+    "workplace": "президент Міжнародного благодійного фонду «Міжнародний фонд досліджень освітньої політики»",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "publishing.taxon@gmail.com",
+    "emailAlt": "publishing.taxon@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 331 92 25",
+        "tel": "+380503319225"
+      }
+    ],
+    "birth": "22.03.1951",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/taras-volodymyrovych-finikov.jpg",
+    "presidium": false,
+    "board": true
+  },
+  {
+    "slug": "folomeev-m-a",
+    "name": "Максим Анатолієвич Фоломєєв",
+    "role": "кандидат політичних наук, доцент",
+    "workplace": "НАЗЯВО",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "m.a.folomeev@karazin.ua",
+    "emailAlt": "m.a.folomeev@karazin.ua",
+    "phone": [
+      {
+        "display": "+380 93 759 74 81",
+        "tel": "+380937597481"
+      }
+    ],
+    "birth": "18.02.1986",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/folomeev-m-a.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "oleksandr-volodymyrovych-khyzhniak",
+    "name": "Олександр Володимирович Хижняк",
+    "role": "Доктор соціологічних наук, професор.",
+    "workplace": "Проєктний менеджер, Центр міжнародного співробітництва, Вільний Університет Амстердаму.",
+    "city": "",
+    "cityId": null,
+    "email": "oleks.khyzhniak@gmail.com",
+    "emailAlt": "oleks.khyzhniak@gmail.com",
+    "phone": [
+      {
+        "display": "31682546321",
+        "tel": "31682546321"
+      }
+    ],
+    "birth": "18.02.1986",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "vadym-mykhailovych-khmarskyi",
+    "name": "Вадим Михайлович Хмарський",
+    "role": "Професор кафедри історії України та спеціальних історичних дисциплін",
+    "workplace": "Одеський національний університет імені І.І.Мечникова",
+    "city": "Одеса",
+    "cityId": "odesa",
+    "email": "khmarskyi@ukr.net",
+    "emailAlt": "khmarskyi@onu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 97 716 02 60",
+        "tel": "+380977160260"
+      }
+    ],
+    "birth": "17.05.1967",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "anastasiia-oleksandrivna-khmel",
+    "name": "Анастасія Олександрівна Хмель",
+    "role": "кандидат історичних наук, доцент, декан факультету політичних наук",
+    "workplace": "Чорноморський національний університет імені Петра Могили",
+    "city": "Миколаїв",
+    "cityId": "mykolaiv",
+    "email": "khmel@chmnu.edu.ua",
+    "emailAlt": "nastia.khmel.ukr@gmail.com",
+    "phone": [
+      {
+        "display": "+380 99 271 97 00",
+        "tel": "+380992719700"
+      }
+    ],
+    "birth": "09.04.1983",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "khovrak-inna-viktorivna",
+    "name": "Інна Вікторівна Ховрак",
+    "role": "д.е.н., професор",
+    "workplace": "Керівник Центру передового досвіду з питань сталого розвитку",
+    "city": "Кременчук",
+    "cityId": null,
+    "email": "inna.khovrak.w@gmail.com",
+    "emailAlt": "inna.khovrak@ukr.net",
+    "phone": [
+      {
+        "display": "+380 96 255 90 59",
+        "tel": "+380962559059"
+      }
+    ],
+    "birth": "18.10.1984",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/khovrak-inna-viktorivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "natalia-iuriivna-tsybuliak",
+    "name": "Наталя Юріївна Цибуляк",
+    "role": "кандидат психологічних наук, доцент",
+    "workplace": "Бердянський державний педагогічний університет",
+    "city": "Бердянськ",
+    "cityId": "berdiansk",
+    "email": "nata.tsibulyak@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 209 68 68",
+        "tel": "+380502096868"
+      }
+    ],
+    "birth": "10.06.1986",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "/people/natalia-iuriivna-tsybuliak.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "inna-petrivna-chaika",
+    "name": "Інна Петрівна Чайка",
+    "role": "к.е.н., доцент, доцент кафедри менеджменту",
+    "workplace": "ВНЗ Укоопспілки \"Полтавсьький університет економіки і торгівлі\"",
+    "city": "Полтава",
+    "cityId": "poltava",
+    "email": "nchajca@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 50 108 00 88",
+        "tel": "+380501080088"
+      }
+    ],
+    "birth": "04.09.1973",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "larysa-volodymyrivna-shaulska",
+    "name": "Лариса Володимирівна Шаульська",
+    "role": "доктор економічних наук, професор, Заслужений працівник освіти України",
+    "workplace": "професор кафедри економіки підприємства КНУ імені Тараса Шевченка",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "shaulska@knu.ua",
+    "emailAlt": "shaulskayalv@gmail.com",
+    "phone": [
+      {
+        "display": "+380 50 348 00 90",
+        "tel": "+380503480090"
+      }
+    ],
+    "birth": "13.04.1970",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "/people/larysa-volodymyrivna-shaulska.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "liudmyla-valeriivna-sherstiuk",
+    "name": "Людмила Валеріївна Шерстюк",
+    "role": "кандидит педагогічних наук, доцент",
+    "workplace": "Чорноморський національний університет імені Петра Могили",
+    "city": "Миколаїв",
+    "cityId": "mykolaiv",
+    "email": "lvsherstiuk@gmail.com",
+    "emailAlt": "lvsherstiuk@gmail.com",
+    "phone": [
+      {
+        "display": "+380 66 992 18 72",
+        "tel": "+380669921872"
+      }
+    ],
+    "birth": "29.08.1978",
+    "joined": "2022",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iryna-serhiivna-shkura",
+    "name": "Ірина Сергіївна Шкура",
+    "role": "канд., ек. наук, доцент, проректор із забезпечення якості вищої освіти",
+    "workplace": "Університет імені Альфреда Нобеля",
+    "city": "Гайжюнай (Литва)",
+    "cityId": null,
+    "email": "i.shkura@duan.edu.ua",
+    "emailAlt": "i.shkura@duan.edu.ua",
+    "phone": [
+      {
+        "display": "+380 67 242 27 16",
+        "tel": "+380672422716"
+      }
+    ],
+    "birth": "31.01.1980",
+    "joined": "2021",
+    "basis": "Заява",
+    "photo": "/people/iryna-serhiivna-shkura.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "veronika-valeriivna-shmahina",
+    "name": "Вероніка Валеріївна Шмагіна",
+    "role": "Кандидат економічних наук ,",
+    "workplace": "Одеський національний університет імені І.І. Мечникова, заступник директора ІМЕМ з питань маркетингу та комунікаційної політики",
+    "city": "Одеса",
+    "cityId": "odesa",
+    "email": "vshmagina@ukr.net",
+    "emailAlt": "vshmagina@onu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 67 483 14 18",
+        "tel": "+380674831418"
+      }
+    ],
+    "birth": "02.12.1962",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "andrij-vasylovych-shpakov",
+    "name": "Андрій Васильович Шпаков",
+    "role": "кандидат технічних наук, доцент, доцент кафедри менеджменту в будівництві",
+    "workplace": "начальник навчального відділу Київського національного університету будівництва і архітектури",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "shpakov.a@gmail.com",
+    "emailAlt": "shpakov.av@knuba.edu.ua",
+    "phone": [
+      {
+        "display": "+380 97 389 38 68",
+        "tel": "+380973893868"
+      }
+    ],
+    "birth": "22.02.1979",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/andrij-vasylovych-shpakov.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "kyryl-kostiantynovych-shcherbyna",
+    "name": "Кирил Костянтинович Щербина",
+    "role": "Доцент кафедри машинобудування, мехатроніки і робототехніки, кандидат технічних наук, доцент",
+    "workplace": "Центральноукраїнський національний технічний університет",
+    "city": "Кропивницький",
+    "cityId": null,
+    "email": "kir2912s@ukr.net",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 99 476 35 64",
+        "tel": "+380994763564"
+      }
+    ],
+    "birth": "29.12.1987",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "viktoriia-volodymyrivna-iavorska",
+    "name": "Вікторія Володимирівна Яворська",
+    "role": "доктор географічних наук , професор кафедри економічної та соціальної географії і туризму",
+    "workplace": "декан геолого-географічного факультету Одеського національного університету імені І.І. Мечникоіва",
+    "city": "Одеса",
+    "cityId": "odesa",
+    "email": "yavorskaya@onu.edu.ua",
+    "emailAlt": "yavorskaya@onu.edu.ua",
+    "phone": [
+      {
+        "display": "+380 67 315 46 60",
+        "tel": "+380673154660"
+      }
+    ],
+    "birth": "27.07.1974",
+    "joined": "2020",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "ilona-oleksandrivna-iasnolob",
+    "name": "Ілона Олександрівна Яснолоб",
+    "role": "Начальник науково-дослідного сектора, кандидат економічних наук, доцент",
+    "workplace": "Полтавський державний аграрний університет",
+    "city": "Полтава",
+    "cityId": "poltava",
+    "email": "ilona.yasnolob@pdau.edu.ua",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 96 291 51 21",
+        "tel": "+380962915121"
+      }
+    ],
+    "birth": "21.10.1988",
+    "joined": "2025",
+    "basis": "Заява",
+    "photo": "",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iatsyshyn-anna-volodymyrivna",
+    "name": "Анна Володимирівна Яцишин",
+    "role": "Доктор педагогічних наук, старший науковий срівробітник, провідний науковий співробітник Відділу хмаро орієнтованих систем і штучного інтелекту в освіті",
+    "workplace": "Інститут цифровізації освіти НАПН України, Київ",
+    "city": "Київ",
+    "cityId": "kyiv",
+    "email": "anna13.00.10@gmail.com",
+    "emailAlt": "",
+    "phone": [
+      {
+        "display": "+380 66 311 19 52",
+        "tel": "+380663111952"
+      }
+    ],
+    "birth": "07.03.1984",
+    "joined": "2024",
+    "basis": "Заява",
+    "photo": "/people/iatsyshyn-anna-volodymyrivna.jpg",
+    "presidium": false,
+    "board": false
+  },
+  {
+    "slug": "iatsyshyn-teodoziia-mykhajlivna",
+    "name": "Теодозія Михайлівна Яцишин",
+    "role": "доктор технічних наук, доцент, професор кафедри технологій захисту наколишнього середовища",
+    "workplace": "Івано-Франківського національного технічного університету нафти і газу",
+    "city": "Івано-Франківськ",
+    "cityId": "ivanofrankivsk",
+    "email": "yatsyshyn.t@gmail.com",
+    "emailAlt": "t.yatsyshyn@nung.edu.ua",
+    "phone": [
+      {
+        "display": "+380 50 933 68 51",
+        "tel": "+380509336851"
+      }
+    ],
+    "birth": "03.05.1983",
+    "joined": "2019",
+    "basis": "Заява",
+    "photo": "/people/iatsyshyn-teodoziia-mykhajlivna.jpg",
+    "presidium": false,
+    "board": false
+  }
+]

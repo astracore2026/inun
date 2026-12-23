@@ -1,0 +1,248 @@
+[
+  {
+    "id": "kyiv",
+    "name": "Київ",
+    "nameEn": "Kyiv",
+    "lat": 50.4501,
+    "lng": 30.5234,
+    "count": 31,
+    "people": [
+      [
+        "Тарас Фініков",
+        "ВГО «Інноваційний університет»",
+        "AUA Innovative University"
+      ],
+      [
+        "Олеся Ващук",
+        "ВГО «Інноваційний університет»",
+        "AUA Innovative University"
+      ],
+      [
+        "Євгенія Поліщук",
+        "КНЕУ ім. Вадима Гетьмана",
+        "Kyiv National Economic University"
+      ],
+      [
+        "Зоряна Луцишин",
+        "КНУ ім. Тараса Шевченка",
+        "Taras Shevchenko National University of Kyiv"
+      ],
+      [
+        "Мирослава Босовська",
+        "Державний торговельно-економічний університет",
+        "State University of Trade and Economics"
+      ]
+    ]
+  },
+  {
+    "id": "kharkiv",
+    "name": "Харків",
+    "nameEn": "Kharkiv",
+    "lat": 49.9935,
+    "lng": 36.2304,
+    "count": 11,
+    "people": [
+      [
+        "Світлана Бережна",
+        "ХНПУ ім. Г. С. Сковороди",
+        "H. S. Skovoroda KhNPU"
+      ],
+      [
+        "Сергій Махновський",
+        "ХНУ ім. В. Н. Каразіна",
+        "V. N. Karazin Kharkiv National University"
+      ]
+    ]
+  },
+  {
+    "id": "dnipro",
+    "name": "Дніпро",
+    "nameEn": "Dnipro",
+    "lat": 48.4647,
+    "lng": 35.0462,
+    "count": 14,
+    "people": [
+      [
+        "Сергій Касян",
+        "НТУ «Дніпровська політехніка»",
+        "Dnipro University of Technology"
+      ]
+    ]
+  },
+  {
+    "id": "lviv",
+    "name": "Львів",
+    "nameEn": "Lviv",
+    "lat": 49.8397,
+    "lng": 24.0297,
+    "count": 10,
+    "people": []
+  },
+  {
+    "id": "odesa",
+    "name": "Одеса",
+    "nameEn": "Odesa",
+    "lat": 46.4825,
+    "lng": 30.7233,
+    "count": 8,
+    "people": []
+  },
+  {
+    "id": "sumy",
+    "name": "Суми",
+    "nameEn": "Sumy",
+    "lat": 50.9077,
+    "lng": 34.7981,
+    "count": 9,
+    "people": [
+      [
+        "Юрій Данько",
+        "Сумський національний аграрний університет",
+        "Sumy National Agrarian University"
+      ]
+    ]
+  },
+  {
+    "id": "ternopil",
+    "name": "Тернопіль",
+    "nameEn": "Ternopil",
+    "lat": 49.5535,
+    "lng": 25.5948,
+    "count": 5,
+    "people": []
+  },
+  {
+    "id": "cherkasy",
+    "name": "Черкаси",
+    "nameEn": "Cherkasy",
+    "lat": 49.4444,
+    "lng": 32.0598,
+    "count": 3,
+    "people": []
+  },
+  {
+    "id": "chernivtsi",
+    "name": "Чернівці",
+    "nameEn": "Chernivtsi",
+    "lat": 48.2917,
+    "lng": 25.9352,
+    "count": 1,
+    "people": [
+      [
+        "Ольга Мартинюк",
+        "ЧНУ ім. Юрія Федьковича",
+        "Yuriy Fedkovych Chernivtsi National University"
+      ]
+    ]
+  },
+  {
+    "id": "uzhhorod",
+    "name": "Ужгород",
+    "nameEn": "Uzhhorod",
+    "lat": 48.6208,
+    "lng": 22.2879,
+    "count": 2,
+    "people": []
+  },
+  {
+    "id": "vinnytsia",
+    "name": "Вінниця",
+    "nameEn": "Vinnytsia",
+    "lat": 49.2331,
+    "lng": 28.4682,
+    "count": 3,
+    "people": []
+  },
+  {
+    "id": "lutsk",
+    "name": "Луцьк",
+    "nameEn": "Lutsk",
+    "lat": 50.7472,
+    "lng": 25.3254,
+    "count": 4,
+    "people": []
+  },
+  {
+    "id": "zhytomyr",
+    "name": "Житомир",
+    "nameEn": "Zhytomyr",
+    "lat": 50.2547,
+    "lng": 28.6587,
+    "count": 3,
+    "people": []
+  },
+  {
+    "id": "poltava",
+    "name": "Полтава",
+    "nameEn": "Poltava",
+    "lat": 49.5883,
+    "lng": 34.5514,
+    "count": 5,
+    "people": []
+  },
+  {
+    "id": "mykolaiv",
+    "name": "Миколаїв",
+    "nameEn": "Mykolaiv",
+    "lat": 46.975,
+    "lng": 31.9946,
+    "count": 6,
+    "people": []
+  },
+  {
+    "id": "zaporizhzhia",
+    "name": "Запоріжжя",
+    "nameEn": "Zaporizhzhia",
+    "lat": 47.8388,
+    "lng": 35.1396,
+    "count": 3,
+    "people": []
+  },
+  {
+    "id": "berdiansk",
+    "name": "Бердянськ",
+    "nameEn": "Berdiansk",
+    "lat": 46.755,
+    "lng": 36.7985,
+    "count": 3,
+    "people": [
+      [
+        "Ольга Гуренко",
+        "Бердянський державний педагогічний університет",
+        "Berdiansk State Pedagogical University"
+      ],
+      [
+        "Наталя Цибуляк",
+        "Бердянський державний педагогічний університет",
+        "Berdiansk State Pedagogical University"
+      ]
+    ]
+  },
+  {
+    "id": "donetsk",
+    "name": "Донецьк",
+    "nameEn": "Donetsk",
+    "lat": 48.0159,
+    "lng": 37.8028,
+    "count": 1,
+    "people": []
+  },
+  {
+    "id": "luhansk",
+    "name": "Луганськ",
+    "nameEn": "Luhansk",
+    "lat": 48.574,
+    "lng": 39.3078,
+    "count": 0,
+    "people": []
+  },
+  {
+    "id": "ivanofrankivsk",
+    "name": "Івано-Франківськ",
+    "nameEn": "Ivano-Frankivsk",
+    "lat": 48.9226,
+    "lng": 24.7111,
+    "count": 8,
+    "people": []
+  }
+]

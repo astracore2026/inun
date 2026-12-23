@@ -1,0 +1,57 @@
+export const oblastNamesUk: Record<string, string> = {
+  "Kherson Oblast": "Херсонська область",
+  "Volyn Oblast": "Волинська область",
+  "Rivne Oblast": "Рівненська область",
+  "Zhytomyr Oblast": "Житомирська область",
+  "Kyiv Oblast": "Київська область",
+  "Chernihiv Oblast": "Чернігівська область",
+  "Sumy Oblast": "Сумська область",
+  "Kharkiv Oblast": "Харківська область",
+  "Luhansk Oblast": "Луганська область",
+  "Donetsk Oblast": "Донецька область",
+  "Zaporizhia Oblast": "Запорізька область",
+  "Lviv Oblast": "Львівська область",
+  "Ivano-Frankivsk Oblast": "Івано-Франківська область",
+  "Zakarpattia Oblast": "Закарпатська область",
+  "Ternopil Oblast": "Тернопільська область",
+  "Chernivtsi Oblast": "Чернівецька область",
+  "Odessa Oblast": "Одеська область",
+  "Mykolaiv Oblast": "Миколаївська область",
+  "Autonomous Republic of Crimea": "Автономна Республіка Крим",
+  "Vinnytsia Oblast": "Вінницька область",
+  "Khmelnytskyi Oblast": "Хмельницька область",
+  "Cherkasy Oblast": "Черкаська область",
+  "Poltava Oblast": "Полтавська область",
+  "Dnipropetrovsk Oblast": "Дніпропетровська область",
+  "Kirovohrad Oblast": "Кіровоградська область",
+  Kyiv: "Київ",
+  Sevastopol: "Севастополь",
+};
+
+export const cityIso: Record<string, string> = {
+  kyiv: "UA-30",
+  kharkiv: "UA-63",
+  dnipro: "UA-12",
+  lviv: "UA-46",
+  odesa: "UA-51",
+  sumy: "UA-59",
+  ternopil: "UA-61",
+  cherkasy: "UA-71",
+  chernivtsi: "UA-77",
+  uzhhorod: "UA-21",
+  vinnytsia: "UA-05",
+  lutsk: "UA-07",
+  zhytomyr: "UA-18",
+  poltava: "UA-53",
+  mykolaiv: "UA-48",
+  zaporizhzhia: "UA-23",
+  berdiansk: "UA-23",
+  donetsk: "UA-14",
+  luhansk: "UA-09",
+  ivanofrankivsk: "UA-26",
+};
+
+export function linkedIso(iso: string) {
+  if (iso === "UA-30" || iso === "UA-32") return ["UA-30", "UA-32"];
+  return [iso];
+}

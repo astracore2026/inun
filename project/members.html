@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.members">Учасники — Інноваційний університет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="members.html">
+  <a class="skip" href="#main" data-i18n="skip">До змісту</a>
+  <div data-site-header></div>
+  <main id="main">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html" data-i18n="nav.home">Головна</a> / <span data-i18n="members.crumb">Учасники</span></p>
+      <p class="kicker" data-i18n="members.kicker">Довідник</p>
+      <h1 data-i18n="members.h1">Учасники за областями і містами</h1>
+      <p class="lead" data-i18n="members.lead">На карті — контури областей. Цифра в кружечку — кількість експертів у місті. Нижче — президія і правління.</p>
+    </div>
+
+    <section class="map-block">
+      <div class="wrap">
+        <div class="map-head">
+          <div>
+            <h2 data-i18n="members.map.h2">Карта мережі</h2>
+            <p class="muted" data-i18n="members.map.p">Оберіть місто на карті — справа з’являться експерти.</p>
+          </div>
+          <label class="map-select">
+            <span data-i18n="map.choose">Місто</span>
+            <select id="city-select"></select>
+          </label>
+        </div>
+        <div class="map-layout">
+          <div id="ua-map" role="application" data-i18n-aria="map.aria" aria-label="Карта України"></div>
+          <aside class="panel" id="city-panel"></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <p class="kicker" data-i18n="about.presidium">Президія</p>
+      <h2 data-i18n="members.strategy">Хто формує стратегію</h2>
+      <div class="people-grid" data-presidium></div>
+    </section>
+
+    <section class="wrap">
+      <p class="kicker" data-i18n="about.board">Правління</p>
+      <h2 data-i18n="members.ops">Операційна команда</h2>
+      <div class="people-grid" data-board></div>
+    </section>
+
+    <section class="wrap">
+      <p class="kicker">96</p>
+      <h2 data-i18n="members.directory">Усі учасники</h2>
+      <div class="people-toolbar">
+        <input type="search" data-people-search placeholder="Пошук за іменем або містом">
+      </div>
+      <div class="people-grid" data-people></div>
+      <div class="page-end">
+        <a class="btn" href="about.html" data-i18n="members.cta.join">Як стати членом</a>
+        <a class="btn btn-ghost" href="contacts.html" data-i18n="members.cta.write">Написати нам</a>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="js/i18n.js"></script>
+  <script src="js/chrome.js"></script>
+  <script src="js/people.js"></script>
+  <script src="js/cities.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/members.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.contacts">Контакти — Інноваційний університет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contacts.html">
+  <a class="skip" href="#main" data-i18n="skip">До змісту</a>
+  <div data-site-header></div>
+  <main id="main" class="wrap">
+    <p class="crumbs"><a href="index.html" data-i18n="nav.home">Головна</a> / <span data-i18n="contacts.crumb">Контакти</span></p>
+    <section class="split">
+      <div>
+        <p class="kicker" data-i18n="contacts.kicker">Зв’язок</p>
+        <h1 data-i18n="contacts.h1">Напишіть організації</h1>
+        <p class="lead" data-i18n="contacts.lead">Запити про членство, школи, партнерство і пресу — на пошту або через форму.</p>
+        <p><strong>Email</strong><br><a class="link" href="mailto:info@inun.org.ua">info@inun.org.ua</a></p>
+        <p><strong data-i18n="contacts.phone">Телефон</strong><br><a class="link" href="tel:+380675597646">+38 (067) 559-76-46</a></p>
+        <p><strong>Facebook</strong><br><a class="link" href="https://www.facebook.com/innovateuni/" rel="noopener">facebook.com/innovateuni</a></p>
+        <p><strong data-i18n="contacts.address">Адреса</strong><br><span data-i18n="contacts.addr">01032, Україна, Київ, вул. Саксаганського, 112б, оф. 22</span></p>
+        <p class="note" data-i18n="contacts.note">У футері старого сайту досі вказано просп. Володимира Івасюка, 27а, оф. 148. Перед публікацією залиште одну адресу.</p>
+      </div>
+      <form class="form" onsubmit="event.preventDefault(); this.querySelector('[data-ok]').hidden=false;">
+        <h2 data-i18n="contacts.form.h">Форма звернення</h2>
+        <label><span data-i18n="contacts.form.name">Ім’я та прізвище</span><input name="name" required></label>
+        <label>Email<input type="email" required></label>
+        <label><span data-i18n="contacts.form.topic">Тема</span>
+          <select name="topic" style="width:100%;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:10px 0;font:inherit">
+            <option data-i18n="contacts.form.o1">Членство у ВГО</option>
+            <option data-i18n="contacts.form.o2">Проєкт лідерства</option>
+            <option data-i18n="contacts.form.o3">Школи підвищення кваліфікації</option>
+            <option data-i18n="contacts.form.o4">Партнерство</option>
+            <option data-i18n="contacts.form.o5">Преса</option>
+            <option data-i18n="contacts.form.o6">Інше</option>
+          </select>
+        </label>
+        <label><span data-i18n="contacts.form.msg">Повідомлення</span><textarea rows="5" required></textarea></label>
+        <button class="btn" type="submit" data-i18n="contacts.form.send">Надіслати</button>
+        <p data-ok hidden data-i18n="contacts.form.ok">Дякуємо. У цьому прототипі лист на сервер не йде — підключіть пошту перед запуском.</p>
+      </form>
+    </section>
+    <section>
+      <h2 data-i18n="contacts.ask">Що можна запитати</h2>
+      <div class="values">
+        <div><h3 data-i18n="contacts.a1.h">Вступ</h3><p class="muted" data-i18n="contacts.a1.p">Заява, рекомендації, участь у проєкті лідерства.</p></div>
+        <div><h3 data-i18n="contacts.a2.h">Сесії</h3><p class="muted" data-i18n="contacts.a2.p">Конкурс заявок, школи, семінари в Києві й Варшаві.</p></div>
+        <div><h3 data-i18n="contacts.a3.h">Партнерство</h3><p class="muted" data-i18n="contacts.a3.p">Університети, НАЗЯВО, міжнародні фонди.</p></div>
+        <div><h3 data-i18n="contacts.a4.h">Медіа</h3><p class="muted" data-i18n="contacts.a4.p">Коментарі правління і президії.</p></div>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="js/i18n.js"></script>
+  <script src="js/chrome.js"></script>
+</body>
+</html>
